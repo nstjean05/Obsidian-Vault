@@ -48,7 +48,7 @@
 	- Each datagram carries one transport layer segment
 	- Each segment has source, destination, port number
 - Host uses *IP address and port numbers* to direct segment to appropriate socket
-![218](Pasted%20image%2020261027152043.png)
+![218](z.%20Images/Pasted%20image%2020261027152043.png)
 #### UDP Connectionless Demultiplexing
 - Recall: When creating a socket, one must specify the host-local port #
 - When *creating* a datagram to send into UDP socket, must specify:
@@ -59,7 +59,7 @@
 	- Directs UDP segment to socket with that port #
 - IP/UDP datagrams with same destination port #, but different source IP addresses and/or source port numbers will be directed to the same socket at receiving host
 	- UDP demultiplexing only happens on the basis of the destination port number
-![451](Pasted%20image%2020261027152601.png)
+![451](z.%20Images/Pasted%20image%2020261027152601.png)
 - On the other side...
 	- P1 --> P4, Source: 6428, Dest: 5774
 	- P4 --> P1, Source: 5774, Dest: 6428
@@ -74,7 +74,7 @@
 - Server may support many simultaneous TCP sockets
 	- Each identified by its own 4-tuple
 	- Each associated with a different connecting client process
-![449](Pasted%20image%2020261027153113.png)
+![449](z.%20Images/Pasted%20image%2020261027153113.png)
 - Notice that the destination port number, in all diagrams, is 80
 - In **UDP**, we would have demultiplexed solely on the basis of that destination port number
 	- In **TCP**, because it is connection oriented, we demultiplex on the 4-tuple
@@ -117,10 +117,10 @@
 #### UDP Segment Header
 - Only 4 fields + payload
 - Length --> Length of payload
-![284](Pasted%20image%2020261027154117.png)
+![284](z.%20Images/Pasted%20image%2020261027154117.png)
 #### Internet Checksum Field
 - Goal is to detect errors (flipped bits) in transmitted segment
-![275](Pasted%20image%2020261027154241.png)
+![275](z.%20Images/Pasted%20image%2020261027154241.png)
 - **Sender**
 	- Treat contents of UDP segment as a sequence of 16-bit integers
 	- Checksum: Addition of segment content
@@ -157,7 +157,7 @@
 	- NAKs - Receiver explicitly tells sender that pkt had errors
 		- Sender then retransmits pkt on receipt of NAK
 - Stop and wait method: sender sends a packet, then waits for a response
-![466](Pasted%20image%2020261027161210.png)
+![466](z.%20Images/Pasted%20image%2020261027161210.png)
 - One major flaw: What happens when ACK/NAK is corrupted
 	- Can't just retransmit, or we get duplicates
 - Handling duplicates
@@ -171,7 +171,7 @@
 	- Four states:
 		- First two are for sending when sequence number is 0
 		- Second two for sequence number 1
-![450](Pasted%20image%2020261027171237.png)
+![450](z.%20Images/Pasted%20image%2020261027171237.png)
 - Either way, the corruption is caught and resolved.
 - **Sender**
 	- Sequence number added to packet
@@ -193,7 +193,7 @@
 		- Retransmission will be a duplicate, but sequence numbers handle this
 		- Receiver must specify the sequence number of packet being ACKed
 	- Use countdown timer to interrupt after a reasonable amount of time is passed
-![413](Pasted%20image%2020261027172714.png)
+![413](z.%20Images/Pasted%20image%2020261027172714.png)
 - **Example**
 	1. Sender send pkt0 to Receiver
 	2. Receiver receives pkt0
@@ -235,13 +235,13 @@
 - On receipt of out of order packet,
 	- Can discard (don't buffer) or buffer - an implementation decision
 	- re-ACK pkt with highest in-order seq num
-![509](Pasted%20image%2020261027174702.png)
+![509](z.%20Images/Pasted%20image%2020261027174702.png)
 #### Selective Repeat
 - Receiver individually ACKs all correctly received packets
 	- Buffers packets, as needed, for eventual in-order delivery to upper layer
 - Sender times out or retransmits individually for unACKed packets
 	- Sender maintains time for each unACKed packet
-![508](Pasted%20image%2020261027174930.png)
+![508](z.%20Images/Pasted%20image%2020261027174930.png)
 - **Sender**
 	- Data from above:
 		- If next available seq num in window, send packetg
@@ -258,7 +258,7 @@
 	- Packet n in (rcvbase - N, rcvbase - 1)
 		- ACK(n)
 	- Otherwise, ignore
-![490](Pasted%20image%2020261027175500.png)
+![490](z.%20Images/Pasted%20image%2020261027175500.png)
 # 3.5 - Connection-Oriented Transport (TCP)
 #### TCP Overview
 - Point to point
@@ -275,7 +275,7 @@
 	- Handshaking initializes sender, receiver state before data exchange
 - Flow controlled
 	- Sender will not overwhelm receiver
-![555](Pasted%20image%2020261027190354.png)
+![555](z.%20Images/Pasted%20image%2020261027190354.png)
 #### TCP Sequence Numbers, ACKs
 - Sequence Numbers
 	- Byte stream 'number' of first byte in segment's data
@@ -283,7 +283,7 @@
 	- Sequence number of next byte expected from the other side
 	- Cumulative ACK
 - TCP spec doesn't decide how to handle out of order packets
-![](Pasted%20image%2020261027190659.png)
+![](z.%20Images/Pasted%20image%2020261027190659.png)
 - Sequence numbers go up alternating
 	- ACK goes up on each send from A --> B
 	- Seq goes up on each send B --> A
@@ -349,7 +349,7 @@
 - **TCP Fast Retransmit**
 	- If sender receives 3 ACKs for same data, resend unACKed segment with smallest sequence number
 		- Likely that unACKed segment was lost, so don't wait for a timeout
-![249](Pasted%20image%2020261027192241.png)
+![249](z.%20Images/Pasted%20image%2020261027192241.png)
 #### TCP Flow Control
 - Sometimes network layer data is delivered faster than application layer can remove data from socket buffers
 	- Ex. Trying to drink from a fire hose
@@ -369,13 +369,13 @@
 	- Can't 'see' the other side
 #### 2-Way Handshake Scenarios
 - Flawless scenario:
-![345](Pasted%20image%2020261027193213.png)
+![345](z.%20Images/Pasted%20image%2020261027193213.png)
 - Server is left hanging open with an established connection, but the client has already completed its work and terminated
-![277](Pasted%20image%2020261027193450.png)
+![277](z.%20Images/Pasted%20image%2020261027193450.png)
 - A connection has been re-established, and data retransmitted, but the connection is left open and duplicate data is accepted
-![275](Pasted%20image%2020261027193548.png)
+![275](z.%20Images/Pasted%20image%2020261027193548.png)
 #### TCP 3-Way Handshake
-![](Pasted%20image%2020261027193853.png)
+![](z.%20Images/Pasted%20image%2020261027193853.png)
 - **Setup**
 	- **Server:** creates socket → `bind()` → `listen()` → waits in **LISTEN** state, then `accept()`
 	- **Client:** creates socket → calls `connect((serverName, serverPort))`
@@ -414,7 +414,7 @@
 - Two Flows
 - What happens as arrival rate approaches R/2?
 
-![368](Pasted%20image%2020261027203329.png)
+![368](z.%20Images/Pasted%20image%2020261027203329.png)
 #### Scenario 2: Finite Buffer
 - One router, finite buffers
 - Sender retransmits lost, timed-out packets
@@ -423,14 +423,14 @@
 - Idealization
 	- Packets can be lost due to full buffers
 	- Sender know when packet has been dropped, only resending if packet is known to be lost
-![494](Pasted%20image%2020261027203842.png)
-![249](Pasted%20image%2020261027203852.png)
+![494](z.%20Images/Pasted%20image%2020261027203842.png)
+![249](z.%20Images/Pasted%20image%2020261027203852.png)
 #### Scenario 3: Realistic
 - Realistic scenario: Un-needed duplicates
 - Packets can be lost, dropped at router due to full buffers
 	- Requires retransmission
 - But sender times can time out prematurely, sending two copies, both of which are delivered.
-![417](Pasted%20image%2020261027204043.png)
+![417](z.%20Images/Pasted%20image%2020261027204043.png)
 - Costs of congestions:
 	- More work (retransmission) for given receiver throughput
 	- Unneeded retransmissions: link carries multiple copies of a packet
@@ -453,7 +453,7 @@
 	- Going to 0 --> congestion collapse
 # 3.7 - TCP Congestion Control
 - Approach: Senders can increase sending rate until packet loss occurs, then decrease sending rate on a loss event
-![362](Pasted%20image%2020261027204956.png)
+![362](z.%20Images/Pasted%20image%2020261027204956.png)
 - AIMD - Additive increase, multiplicative decrease
 	- Algorithm dictating how much to cut send rate
 	- Goes up, then drops by a factor of 2
@@ -476,7 +476,7 @@
 	- Double cwnd = cwnd every RTT
 	- Done by incrementing cwnd for every ACK received
 - Summary: Initial rate is slow, but ramps up exponentially fast
-![226](Pasted%20image%2020261027205637.png)
+![226](z.%20Images/Pasted%20image%2020261027205637.png)
 #### From Slow Start to Congestion Avoidance
 - The exponential increase should switch to linear when cwnd gets to 1/2 of its value before timeout
 - Implementation:
@@ -516,7 +516,7 @@
 	- Involves both IP and TCP
 #### TCP Fairness
 - If K TCP sessions share same bottleneck link of bandwidth R, each should have an average rate of R/K
-![384](Pasted%20image%2020261027211035.png)
+![384](z.%20Images/Pasted%20image%2020261027211035.png)
 - TCP is fair under ideal assumptions
 	- Same RTT
 	- Fixed number of sessions only in congestion avoidance

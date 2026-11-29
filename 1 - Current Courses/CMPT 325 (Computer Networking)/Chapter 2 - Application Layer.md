@@ -135,7 +135,7 @@
 6. Repeat steps 1-5 for each of the 10 JPEG objects
 - RTT (Round trip time)
 	- Time needed for a very small packet to go client --> server --> client
-![413](Pasted%20image%2020261026232258.png)
+![413](z.%20Images/Pasted%20image%2020261026232258.png)
 - **Response Time:** 2RTT + file transmission time
 - **Issues**
 	- Requires 2 RTTs per object
@@ -154,7 +154,7 @@
 - Followed by a number of header lines, containing a lot of information about the host, user, language, encoding, etc.
 	- Ended with a blank line (\r\n)
 - General format:
-![567](Pasted%20image%2020261026232916.png)
+![567](z.%20Images/Pasted%20image%2020261026232916.png)
 - As networking students, we don't have to know all these details
 - Common HTTP request messages:
 	- **POST**
@@ -186,7 +186,7 @@
 	3. Cookie file kept on user's host, managed by user's browser
 	4. Back-end DB at Web site
 - Example:
-![](Pasted%20image%2020261026233816.png)
+![](z.%20Images/Pasted%20image%2020261026233816.png)
 - There are many uses for cookies
 	- Authentication
 	- Recommendations
@@ -275,7 +275,7 @@
 4. SMTP client sends Alice's message over the TCP connection
 5. Bob's mail server places the message in Bob's mailbox
 6. Bob invokes his user agent to read message
-![](Pasted%20image%2020261027000522.png)
+![](z.%20Images/Pasted%20image%2020261027000522.png)
 #### SMTP RFC 5321
 - Uses TCP to reliably transfer email message from client to server, port 25
 - Email messages are transferred directly from sending to receiving servers
@@ -356,7 +356,7 @@
 - **Authoritative DNS Servers**
 	- Organization's own DNS server(s), providing authoritative hostname to IP mappings for orgs named hosts
 	- Can be maintained by organization or service provider
-![](Pasted%20image%2020261027113300.png)
+![](z.%20Images/Pasted%20image%2020261027113300.png)
 - **Local DNS Server**
 	- When host makes a DNS query, it is sent to its local DNS server
 	- Local DNS server returns reply, answering:
@@ -370,11 +370,11 @@
 	- Contacted server replies with name of server to contact
 		- "I don't know this name, but ask this server"
 	- This uses a lot of traffic, and DNS caching can speed this up
-![380](Pasted%20image%2020261027113749.png)
+![380](z.%20Images/Pasted%20image%2020261027113749.png)
 - **Recursive Query**
 	- Puts burden of name resolution on contacted name server
 	- Heavy load at upper levels of the hierarchy
-![377](Pasted%20image%2020261027113947.png)
+![377](z.%20Images/Pasted%20image%2020261027113947.png)
 #### Caching DNS Information
 - Once any name server learns mapping, it caches mapping, and immediately returns a cached mapping in response to a query
 	- Improves response time
@@ -401,7 +401,7 @@
 #### DNS Protocol Messages
 - DNS query and reply messages, both with the same format
 - Header includes ID info, and flags for query/reply, recursion, etc.
-![238](Pasted%20image%2020261027114640.png)
+![238](z.%20Images/Pasted%20image%2020261027114640.png)
 #### Example - Get you info into the DNS
 - New startup *Network Utopia*
 	- Register name *networkutopia.com* at DNS registrar
@@ -447,7 +447,7 @@
 - Other challenges
 	- Client interactivity (pause, fast forward, etc.)
 	- Video packets may be lost and retransmitted
-![543](Pasted%20image%2020261027120352.png)
+![543](z.%20Images/Pasted%20image%2020261027120352.png)
 - You want to buffer as little video as possible, without dropping service
 #### Streaming multimedia: DASH
 - When buffering isn't enough to feed the client all the data they're asking for
