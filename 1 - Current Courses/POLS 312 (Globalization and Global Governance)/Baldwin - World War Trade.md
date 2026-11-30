@@ -1,3 +1,21 @@
 https://rbaldwin.substack.com/p/from-world-war-trade-to-domino-regionalism
 - Middle powers as an option to lead 
 - Regional Trade Agreements (RTAs) as a bridge to the new world
+- Domino Theory
+	- Regional trade agreements form
+	- Other countries want to get in on it and join
+- RTAs
+	- Generally don't include massive trade powers
+	- There are many key hubs already
+		- EU
+		- CPTPP
+- The traditional trade order is crumbling
+- US and China and other countries realized they can use trade to make other states give them favourable agreements
+	- US: controls imports
+	- China: controls exports
+- Commercial pressure for cooperation
+	- Companies are a major actor in these trade deals
+- Hubs are made up of different kinds of regional agreements
+	- Deep: EU
+	- Shallow: ASEAN
+	- Web building agreements: A wide reaching number of agreements
