@@ -19,3 +19,4 @@ https://rbaldwin.substack.com/p/from-world-war-trade-to-domino-regionalism
 	- Deep: EU
 	- Shallow: ASEAN
 	- Web building agreements: A wide reaching number of agreements
+- 

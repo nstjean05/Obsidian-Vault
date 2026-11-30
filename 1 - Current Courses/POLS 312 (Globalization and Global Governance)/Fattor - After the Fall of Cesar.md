@@ -17,7 +17,6 @@
     2. **Illiberal international order** with China as hegemon
     3. **Neomedievalism** (new "Dark Age")
     4. **Postcapitalism**
-
 ### Empire
 
 - Hardt and Negri (2000): power shifts from sovereign states to a decentered global sovereign network
