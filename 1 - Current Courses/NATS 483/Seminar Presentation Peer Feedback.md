@@ -56,19 +56,21 @@
 - *What was the central question or argument, and how well was it supported?*
 	- Allergen reduction in Peanuts
 	- We can make some peanuts with reduced effects, but after enough time they may revert
-	- 
 
 - *Which idea or piece of evidence stood out to you, and why?*
 	- Objection of God's design - God made the peanut and the person, so why should we change them?
 		- They are naturally complete and *good*
 	- Not creating a new Eden, but a kind of in between
-	- 
+	- Ecological stewardship and hubris
+		- Do the RNH proteins have uses in other animals?
+		- Drastic consequences on ecosystems
 
 - *Where did it connect with (or challenge) course themes or other presentations?*
-
+	- The idea of humans having dominion over nature
+	- What does this give us the right to do to nature?
 
 - *What question would you want the presenter to explore further?*
-
+	- 
 
 **Clarity & Effectiveness**
 - *Was the structure easy to follow from start to finish?*
