@@ -13,27 +13,40 @@
 	- Chemical catalysts
 		- Ruthenium
 		- Rhodium
+		- Doesn't need chemical engineering to be effective
+		- Has a lot of waste product
+		- Danger to the chemist
 	- Biocatalyst
-		- Transaminnase
+		- Transaminase
+		- Limited substrate range, requiring more effort to be put in at the start of the reaction.
+	- When creating Sitagliptin, there is one less step (2) when using a biocatalyst. Takes out the purification stage that is required when using Rhodium
 
 - *Which idea or piece of evidence stood out to you, and why?*
 	- Sitagliptin
 	- If you can meet a need, it is the Christian's responsibility to try and meet it.
 
 - *Where did it connect with (or challenge) course themes or other presentations?*
-	- 
+	- Strong connections with the Christian call to stewardship
+	- Ez. 34:18 - pay attention to the footprints you leave behind you, because you don't know the impacts you may have
 
 - *What question would you want the presenter to explore further?*
+	- I would be curious of the environmental impacts
+	- How much waste is actually being generated from each reaction, and how many reactions are being conducted?
+
 
 **Clarity & Effectiveness**
 - Was the structure easy to follow from start to finish?
+	- Pretty easy
 
 - Did the visuals, examples or data help you understand the point?
+	- Yes, it all surrounded one main example.
+	- Kind of wish that example had been explained more
 
 - How did the delivery (pace, voice, engagement) shape your experience?
+	- Very direct delivery, it was good
 
 - What is one specific change that would make it even stronger?
-
+	- 
 
 
 
