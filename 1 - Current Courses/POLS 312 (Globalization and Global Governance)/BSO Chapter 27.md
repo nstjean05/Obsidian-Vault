@@ -1,0 +1,348 @@
+#AISummary
+## Chapter 27 — Poverty, Hunger, and Development
+**Tony Evans**
+### Framing Questions
+- If poverty were eradicated, would the capitalist world order survive?
+- Can current levels of hunger be justified in a world of plenty?
+- Is development anything more than the globalization of materialism?
+### 27.1 Introduction
+- Globalization has shifted attention in International Relations from state-centred politics towards **people-focused politics**.
+	- Issues such as poverty, hunger, gender, refugees, and the environment have become central to global politics.
+	- Traditional realist and liberal approaches focused heavily on interstate conflict and security, often neglecting human well-being.
+- Globalization generates wealth but does not distribute it equally.
+	- Income inequality continues to increase in both rich and poor countries.
+	- Women and girls, particularly in sub-Saharan Africa, experience disproportionate economic disadvantage.
+	- Globalization can enrich and impoverish societies simultaneously.
+- The UN established the **Millennium Development Goals (MDGs)** to address global development.
+	- Eight goals included poverty reduction, health, gender equality, education, and environmental protection.
+	- The first goal aimed to halve the number of people living on less than $1.25 per day by 2015.
+	- The later **Sustainable Development Goals (SDGs)** continued these efforts, using a revised extreme-poverty baseline of $1.90 per day.
+- The chapter distinguishes between two broad approaches to poverty, hunger, and development.
+	- **Orthodox approach:** Accepts the principles of the neoliberal global economic order, including free markets, individualism, consumerism, and the monetization of social life.
+	- **Critical alternative approach:** Argues that poverty and development cannot be understood through money and material wealth alone; community, culture, political power, and spiritual well-being also matter.
+#### Box 27.1 — The Rise of Poverty and Hunger on the International Agenda
+- Traditional International Relations scholarship concentrated on interstate conflict and treated human security and development as separate subjects.
+- Dependency theorists highlighted persistent inequality and unequal North-South relationships but received limited attention.
+- During the 1990s, poverty and hunger gained greater academic attention.
+	- Postcolonial, Marxist, human security, environmental, and gender perspectives contributed to the debate.
+- Global warming, human rights, pandemics, and international media have further elevated poverty and hunger as global political issues.
+### 27.2 Poverty
+- Poverty is difficult to define because it involves more than a lack of money.
+- International organizations and NGOs generally use three approaches:
+	- **Absolute poverty:** Measures whether people can meet basic human needs, including food, clean water, health care, and shelter.
+		- Usually measured through a minimum daily income.
+		- The UN previously used $1.25 per day and later adopted $1.90 as its extreme-poverty threshold.
+	- **Relative poverty:** Compares people's living conditions and social outcomes with those of others.
+		- Measures can include life expectancy, child mortality, years of education, and food energy.
+		- The UNDP's Human Development Reports use this broader approach to assess conditions across countries.
+	- **Social exclusion:** Focuses on whether people can participate fully in their society.
+		- Includes lack of access to health care, adequate housing, education, social services, and citizenship rights.
+- These definitions overlap, making a single universal definition of poverty difficult.
+- The **orthodox understanding of poverty** is based primarily on income and participation in the global market.
+	- Poverty results when people cannot earn enough money to satisfy their basic needs.
+	- Economic development is understood as stable growth that creates paid employment.
+	- Integration into global markets is presented as the primary route out of poverty.
+- Critics argue that monetary measurements overlook important aspects of human well-being.
+	- Communities may provide for themselves through subsistence production, cultural traditions, spiritual values, shared resources, and social relationships.
+	- People experiencing poverty often identify powerlessness, lack of voice, cultural insecurity, and weakened community ties as major concerns.
+	- An IMF survey found that respondents emphasized these non-material concerns alongside material deprivation.
+- Covid-19 reversed some earlier progress in poverty reduction.
+	- The UN estimated that an additional 119–124 million people were pushed into poverty in 2020.
+	- Poorer countries faced weaker health systems, inadequate social protection, and greater vulnerability.
+	- School closures, unemployment, and interrupted health programmes further worsened conditions.
+	- The long-term effects of climate change create additional uncertainty.
+#### Box 27.2 — Development: A Contested Concept
+- **Orthodox view:**
+	- Poverty means lacking the money to purchase food and other basic material needs.
+	- The solution is to transform traditional subsistence economies into modern industrial and market economies.
+	- Economic growth, GDP per capita, and industrialization measure development.
+	- Assumes unlimited economic growth is possible within a free-market system.
+	- Wealth is expected to benefit all levels of society through **trickle-down**.
+	- Development is generally top-down, relying on external expertise, large investments, advanced technology, and private enterprise.
+- **Alternative view:**
+	- Poverty means being unable to meet material and non-material needs.
+	- Development should create human well-being across social, cultural, political, and economic dimensions.
+	- Emphasizes sufficiency, environmental protection, cultural diversity, community resources, and self-reliance.
+	- Measures development through the fulfilment of human needs, environmental conditions, and political empowerment.
+	- Development should be bottom-up, participatory, locally controlled, and inclusive of marginalized groups.
+- Key Points:
+	- Monetary definitions of poverty dominate government and international organization policies.
+	- The $1.90 poverty line measures material deprivation but overlooks non-material poverty.
+	- Orthodox approaches treat integration into the global economy as the main solution.
+	- Critical alternatives emphasize community, shared resources, cultural values, and political participation.
+### 27.3 Hunger
+- Hunger remains widespread despite substantial increases in global food production.
+	- Food production increased by approximately 17% between the mid-1980s and 2021.
+	- The FAO estimated that global food production was sufficient to feed the world's growing population.
+	- Nevertheless, more than 800 million people were expected to experience chronic hunger by 2030.
+	- Food production may need to increase by approximately 60% by 2050 to feed a projected population of 9.3 billion.
+- Two major explanations account for continuing hunger:
+	- **Orthodox, nature-focused explanation:** Hunger results primarily from population growth exceeding the available food supply.
+	- **Entitlement, society-focused explanation:** Hunger results from unequal distribution and lack of access to food.
+#### 27.3.1 The Orthodox, Nature-Focused Explanation of Hunger
+- Associated with **Thomas Robert Malthus**, particularly his 1798 *Essay on the Principle of Population*.
+- Malthus argued that population grows faster than food production.
+	- Population growth eventually reduces the amount of food available per person.
+	- Starvation and famine then reduce population to a level that can be sustained by available resources.
+- This approach identifies overpopulation as a central cause of hunger.
+	- Solutions focus on reducing fertility and restoring a balance between population and food supply.
+- Criticism: It does not adequately account for unequal access to food or the social and economic conditions that determine who can obtain it.
+#### 27.3.2 The Entitlement, Society-Focused Explanation of Hunger
+- Critics argue that hunger is primarily a problem of **distribution and access**, rather than insufficient food production.
+	- The world produces enough food to feed everyone, yet hundreds of millions remain hungry.
+	- Hunger reflects inequalities built into the global capitalist economic order.
+- Food availability does not guarantee food access.
+	- People may lack the income or resources to purchase food.
+	- Wealthier countries consume a disproportionate share of global food.
+	- Poorer populations are particularly vulnerable to food-price increases.
+- Hunger affects women and children disproportionately.
+	- In 2020, approximately 9.9% of the world's population was undernourished, compared with 8.4% in 2019.
+	- Children experience stunting, wasting, and being underweight, with consequences for their long-term development.
+- Increasing food production alone cannot solve hunger without addressing the structural inequalities that determine access.
+#### 27.3.3 Globalization and Hunger
+- Global food production and distribution have become increasingly organized through **transnational corporations**.
+	- Local food systems are incorporated into global markets.
+	- Subsistence farmers may shift from growing food for their communities to producing cash crops for export.
+	- This reduces land available for local food production.
+- IMF and World Bank **structural adjustment programmes (SAPs)** encouraged poorer countries to expand agricultural exports.
+	- Fertile land previously used to feed local populations was redirected towards export crops.
+	- This approach prioritized earning foreign exchange and achieving economic growth.
+- Global consumption patterns also contribute to food insecurity.
+	- Rising demand for meat, particularly in rapidly growing economies such as China and India, increases pressure on grain supplies.
+	- Approximately one-third of global grain production is used to feed animals.
+	- Agricultural land has also been redirected towards crops used in biofuels.
+- Global agribusiness contributes to environmental degradation and carbon emissions, worsening climate change.
+- The United States played a major role in establishing the global food regime after the Second World War.
+	- US food surpluses supported the shift towards industrialization in developing countries.
+	- Subsistence farmers were encouraged to leave traditional agricultural production and enter waged employment.
+	- This contributed to the decline of local food systems and traditional community structures.
+- International recognition of hunger does not necessarily result in effective action.
+	- The 2009 World Summit on Food Security demonstrated the gap between political commitments and practical responses.
+- Key Points:
+	- Global food production has increased, but hunger and malnutrition remain widespread.
+	- The orthodox explanation emphasizes population growth exceeding food production.
+	- The alternative explanation emphasizes unequal access to available food.
+	- Globalization can increase food production while simultaneously worsening hunger.
+	- Industrialization and global markets can disrupt traditional agricultural systems.
+#### Case Study 27.1 — The State of the World's Children
+- Children represent approximately one-third of the world's population but half of those living in extreme poverty.
+	- Before Covid-19, approximately 365 million children lived in extreme poverty.
+	- Poor nutrition during pregnancy and early childhood can cause lifelong physical and cognitive consequences.
+- The first 1,000 days, from conception to a child's second birthday, are particularly important.
+	- **Stunting:** Inadequate physical and cognitive development caused by prolonged malnutrition.
+	- **Wasting:** Rapid deterioration in physical and cognitive development resulting from acute malnutrition.
+- Globalization contributes to childhood malnutrition through food markets and corporate marketing.
+	- Approximately 77% of global food production was controlled by around 100 corporations in the early 2020s.
+	- Many heavily marketed foods contain high levels of sugar, fat, and salt but have low nutritional value.
+	- Marketing presents convenient processed foods as modern and desirable.
+- Breast milk substitutes provide an important example of corporate influence.
+	- Companies have used social media, maternity wards, government lobbying, and promotional partnerships to market infant formula.
+	- In poorer countries, families may dilute formula to make it last longer, reducing its nutritional value.
+	- The WHO negotiated an international code in 1981 to regulate advertising of breast milk substitutes, but monitoring and enforcement remain weak.
+	- Save the Children estimated that 823,000 child deaths could be prevented annually if formula marketing campaigns were banned in favour of breastfeeding support.
+- Questions:
+	- What moral arguments support feeding the world's children?
+	- What prevents large transnational corporations from being held accountable for their marketing practices?
+### 27.4 Development
+- Development is contested because there is no universally accepted definition.
+	- Every approach reflects particular social and political principles, norms, and values.
+- The chapter examines three broad issues:
+	- The orthodox approach to development and its consequences for less-developed countries.
+	- Critical alternatives that emphasize empowerment, democracy, and human well-being.
+	- The ways mainstream development approaches have responded to criticism.
+#### 27.4.1 Development: The Orthodox, Mainstream Approach
+- After 1945, development policy was shaped by the **liberal international economic order**.
+	- The UN, IMF, World Bank, and GATT formed important parts of the post-war institutional structure.
+	- The system promoted free trade while allowing governments to intervene in markets to support national security and economic stability.
+	- This arrangement became known as **embedded liberalism**.
+- During the Cold War, the US and USSR competed to influence developing and recently decolonized countries.
+	- The US and its allies promoted integration into a capitalist, free-market system.
+	- The USSR supported centrally planned socialist development.
+	- Both sides treated the state as an important agent of development, although they disagreed about its role.
+- The debt crisis of the early 1980s weakened the earlier development model.
+	- Developing countries had borrowed heavily during the 1970s.
+	- Rising interest rates and falling commodity prices made debt repayment increasingly difficult.
+	- The G7 sought to prevent the collapse of the international banking system by ensuring continued debt repayment.
+- The IMF and World Bank introduced extensive **structural adjustment lending**.
+	- Developing countries were encouraged to adopt market-oriented economic policies.
+	- Policies included opening borders to foreign investment, promoting exports, and reducing government spending.
+	- Spending on education, health, and welfare was often cut.
+	- The objective was to create smaller states and more open economies capable of servicing international debt.
+- After the collapse of the socialist bloc in 1989, **neoliberalism** became dominant in development policy.
+	- It promotes free-market capitalism, individual freedom, and private enterprise.
+	- The state should intervene as little as possible in economic and social affairs.
+	- Policies include deregulation, privatization, reduced welfare programmes, and lower business taxation.
+	- Internationally, neoliberalism supports the free movement of capital and the expansion of global markets.
+- The **Washington Consensus** represented the shift towards market-oriented economic policies.
+	- Economic planning increasingly prioritized capital growth and market liberalization.
+	- Trade, finance, and investment liberalization were presented as the main routes to economic development.
+	- The IMF, World Bank, and later WTO helped promote these principles.
+- By the late 1990s, international institutions recognized that neoliberal growth had not eliminated widespread poverty and hunger.
+	- The **post-Washington Consensus** introduced a stronger emphasis on pro-poor growth and poverty reduction.
+	- Poverty Reduction Strategy Papers (PRSPs) became important conditions for development funding.
+	- PRSPs encouraged governments to develop poverty-reduction policies involving civil society, external investors, and local stakeholders.
+	- However, they continued to operate within a broadly neoliberal economic framework.
+- Orthodox measurements suggest substantial progress in reducing poverty.
+	- The UN reported that the proportion of people in the less-developed world living on less than $1.25 per day fell from nearly half to 14% between 1990 and 2015.
+	- The global number declined from approximately 1.9 billion to 836 million.
+	- Much of this progress was attributable to economic growth in China and India.
+	- Other regions, particularly sub-Saharan Africa, continued to experience high poverty levels.
+#### 27.4.2 Development: Alternative Approaches
+- Alternative approaches emerged from NGOs, grassroots movements, some governments, UN agencies, academics, and private foundations.
+- They define development through **human well-being**, rather than economic growth alone.
+	- Poverty includes the absence of social, spiritual, cultural, and community conditions necessary for a fulfilling life.
+	- Development should emphasize human rights, participation, self-determination, and political empowerment.
+	- Community control of shared resources and preservation of cultural identity are important.
+- Alternative development movements have been influenced by other social movements.
+	- Women's movements, peace movements, environmental movements, democracy movements, and cooperative movements have contributed to alternative perspectives.
+- Critics challenge the assumption that economic growth automatically reduces poverty.
+	- GDP can increase while poverty and inequality remain high.
+	- The IMF itself has questioned the effectiveness of trickle-down economics.
+	- Wealth generated at the top does not necessarily reach poorer groups.
+- Robert W. Cox describes two possible responses to social discontent within the neoliberal order:
+	- **Famine relief:** Aid and poverty-reduction programmes intended to reduce discontent.
+	- **Riot control:** Police and military force used when relief measures fail to prevent unrest.
+- Some reformers seek to improve poverty reduction within the existing neoliberal system.
+	- Others argue that poverty is a necessary feature of neoliberalism and cannot be eliminated without transforming the system itself.
+	- Radical alternatives emphasize social solidarity, environmental protection, and a new ethical politics.
+- NGOs and grassroots groups have challenged established development policies.
+	- Campaigns have focused on dams, access to common resources, and the rights of local communities.
+	- The Green movement strengthened environmental and alternative-development campaigns during the 1980s.
+	- The 1992 UN Conference on Environment and Development in Rio provided a parallel forum for NGOs, indigenous peoples, women, and other marginalized groups.
+- The 2008 global financial crisis exposed weaknesses in the global economic system.
+	- Financial markets demonstrated their capacity to create instability and push millions into poverty.
+	- The crisis raised questions about whether national governments retain sufficient power to protect social and economic security in a globalized economy.
+#### 27.4.3 Resistance, Empowerment, and Development
+- Democracy and political participation are central to alternative development.
+	- People should have a meaningful voice in decisions affecting their lives.
+	- Local empowerment and community control are viewed as essential responses to globalization.
+- Globalization has expanded the influence of transnational corporations while weakening some forms of local and national control.
+	- Grassroots movements use human rights language to challenge established power structures.
+	- They seek greater self-determination and protection of community resources.
+- Examples of resistance include:
+	- **Occupy movement (2011):** Challenged economic inequality and concentrated power through the slogan "We are the 99 per cent."
+	- **Arab Spring:** Protests across North Africa and parts of the Middle East reflected discontent with political and economic inequality.
+	- **Global climate protests:** More than 200 events were organized worldwide during the 2021 COP26 conference.
+- Alternative development values diversity over universal adoption of a Western economic model.
+	- It emphasizes cultural identity, substantive democracy, and local decision-making.
+	- Globalization has also been adopted by right-wing movements, including Trump's "America First" policy and Brexit.
+#### 27.4.4 The Orthodox Response to Criticisms
+- The orthodox approach has responded to criticism by incorporating some alternative-development language and policies.
+- **Sustainable development** became an important concept following the 1987 Brundtland Commission.
+	- Development should meet present needs without compromising the ability of future generations to meet their own needs.
+	- Economic growth should not destroy the environmental resources required by future generations.
+	- However, reconciling continuous economic growth with finite natural resources remains difficult.
+- The **Millennium Development Goals (MDGs)** were designed partly to respond to criticism of mainstream development.
+	- Goals included reducing extreme poverty, improving employment, and reducing hunger by 2015.
+	- The UN reported that these targets were largely met.
+	- Policies included debt relief and additional support for poverty-reduction programmes.
+- International institutions increasingly adopted the language of participation and empowerment.
+	- The World Bank introduced guidelines concerning indigenous peoples, resettlement, environmental effects, gender, and disclosure of information.
+	- It introduced social safety nets and promoted microcredit as a tool for women's empowerment.
+	- The IMF developed the **Heavily Indebted Poor Countries (HIPC) initiative** to reduce the debt burden of the poorest countries.
+- Critics argue that these reforms do not fundamentally change neoliberal economic policy.
+	- Participation and empowerment may be incorporated into policy language without changing underlying economic structures.
+	- Gender equality is often treated as an additional consideration rather than being integrated throughout development programmes.
+	- The effectiveness of microcredit and other reforms remains contested.
+- International development funding remains inadequate.
+	- The UN has encouraged developed countries to provide official development assistance equivalent to at least 0.7% of gross national income.
+	- Relatively few countries meet this target.
+	- The 2002 Monterrey Conference included a commitment to address the debt burden of heavily indebted poor countries, but implementation was limited.
+	- Covid-19 also led some states to reduce development funding.
+- The SDGs, adopted in 2015, expanded the development agenda to include 17 goals.
+	- The first two goals focus directly on ending poverty and hunger.
+	- Other goals address health, gender equality, clean water, and related dimensions of human well-being.
+	- Critics argue that the SDGs still do not fully address the structural causes of poverty.
+- The financial requirements for achieving the SDGs are substantial.
+	- A 2020 estimate suggested that eliminating extreme poverty would require approximately $62 billion annually.
+	- Ending world hunger by 2050 would require an additional $83 billion annually beyond existing spending.
+	- Achieving all SDGs was estimated to require $5–$7 trillion annually, compared with approximately $1.4 trillion in current expenditure.
+#### Case Study 27.2 — The Ugandan Family
+- Uganda made progress in reducing poverty and hunger during the MDG period, but food insecurity remained widespread.
+	- Early-2020s estimates suggested approximately 1.4 million Ugandans experienced food insecurity.
+	- National poverty statistics can obscure the differences between individual families and communities.
+- Climate change has worsened agricultural conditions.
+	- Changing weather patterns have reduced harvests.
+	- Farmers have expanded cultivation into less fertile areas and wetlands.
+	- Deforestation has increased as families seek additional agricultural land.
+- Covid-19 intensified existing economic and environmental pressures.
+	- Families experienced declining agricultural production and lost income.
+	- Non-farm income fell by an estimated 60%.
+	- Families responded by reducing food consumption, using savings, borrowing more, and relying on homegrown produce.
+	- Women and children were particularly vulnerable to reduced food consumption and household stress.
+- The pandemic affected children's long-term opportunities.
+	- Poverty and hunger disrupted education and health.
+	- Many children lacked basic literacy skills after leaving primary school.
+	- Stunting and child mortality remained serious problems.
+- The case highlights the importance of sustainable land management.
+	- Agricultural policies must protect soil, water, and biodiversity.
+	- **Climate-smart agriculture** requires access to expertise and financial incentives that support sustainable production.
+- Questions:
+	- Can the conflict between environmental protection and land use be resolved?
+	- What lasting changes might Covid-19 bring to efforts to support poor and hungry populations?
+#### 27.4.5 An Appraisal of the Orthodox Approach's Responses to Its Critics
+- Large UN conferences remain central to international poverty-reduction efforts.
+	- Follow-up conferences often assess progress and refine earlier commitments.
+	- However, their ability to produce meaningful change is frequently questioned.
+- Examples demonstrate the limitations of international agreements.
+	- The 2009 Copenhagen climate conference failed to produce a strong legally binding agreement.
+	- The 1995 Beijing women's conference made only limited progress in integrating gender concerns into the policies of global financial institutions.
+	- Improving women's economic opportunities and political agency requires gender equality to be integrated into all development projects, not treated as an optional addition.
+- Mainstream institutions have introduced reforms partly in response to growing criticism.
+	- The World Bank has expanded environmental and social guidelines.
+	- The IMF and World Bank have introduced debt relief and poverty-reduction initiatives.
+	- However, it remains unclear whether these changes address the fundamental causes of poverty.
+- The central debate is whether neoliberalism can be reformed.
+	- Reformers argue that changes to existing policies can make development more inclusive and sustainable.
+	- More radical critics argue that lasting improvements require replacing the structures of neoliberalism itself.
+- Key Points:
+	- There is no consensus on the meaning of development.
+	- Post-war development policy was dominated by embedded liberalism and later neoliberalism.
+	- Alternative approaches emphasize participation, empowerment, and sustainability.
+	- NGOs, grassroots movements, and some UN organizations have helped advance alternative ideas.
+	- It remains uncertain whether incorporating alternative language into existing policy can produce lasting change.
+### 27.5 Conclusion
+- There is no consensus on how to define poverty, hunger, or development, or on how to solve these problems.
+- Some progress has occurred, but measurements and claims of success remain contested.
+	- Much of the reported reduction in poverty can be attributed to rapid economic growth in China and India.
+	- Other developing countries have experienced less improvement.
+- Globalization creates problems that cannot be managed effectively through traditional national policies alone.
+	- Financial crises, pandemics, and conflict can intensify poverty and hunger across borders.
+	- The international community must develop new political approaches to these shared challenges.
+- Conflict remains a major cause of hunger.
+	- Children in conflict-affected countries experience particularly high levels of malnutrition.
+	- Armed conflict can obstruct humanitarian assistance and create famine.
+	- Hunger may also be deliberately used as a weapon of war.
+- The orthodox neoliberal model is increasingly being questioned.
+	- Globalization has created economic opportunities but also significant risks and inequalities.
+	- The central question is whether globalization can develop a human face.
+- The chapter concludes that the future of development depends on whether the existing neoliberal order can be successfully reformed or whether deeper structural change is necessary.
+#### Opposing Opinions 27.1 — The Neoliberal World Order Will Ultimately Deliver on Its Promise of Development and the Abolition of Poverty and Hunger Worldwide
+- **For:**
+	- Neoliberalism places individual freedom at its centre and supports civil and political rights.
+	- Free-market enterprise allows individuals to use their creativity, develop businesses, and generate wealth for their communities.
+	- **Trickle-down economics** argues that wealth created by successful businesses will eventually benefit poorer groups through investment, employment, and higher wages.
+	- Limited government and low taxation allow individuals and businesses to retain more capital for investment.
+	- The success of the MDGs and economic growth in developing countries demonstrate the potential of the neoliberal order.
+- **Against:**
+	- Neoliberalism defines freedom too narrowly by emphasizing civil and political rights while neglecting economic, social, cultural, and group rights.
+	- Wealth creation depends on a stable social environment, and the benefits should be distributed more fairly among those who contribute to society.
+	- Trickle-down economics often fails because wealth accumulates among the rich and is protected in tax havens.
+	- Reductions in government spending weaken education, health care, housing, welfare, and environmental protection.
+	- Development aid may require poorer countries to reduce social spending.
+	- Claimed reductions in poverty and hunger do not necessarily demonstrate sustainable progress; many improvements rely on external funding and innovation rather than local knowledge and community initiative.
+- Questions:
+	- Will the global reach and intensity of neoliberalism reduce poverty and hunger?
+	- Does wealth generated by globalization accumulate at the top or trickle down to poorer groups?
+	- Is there a human right to food, and who has the responsibility to fulfil it?
+### Chapter Questions
+1. Define poverty.
+2. Explain the orthodox approach to development and outline its measurement criteria.
+3. Summarize and assess the critical alternative model of development.
+4. In what ways has the neoliberal approach to development responded to its critics?
+5. Outline the advantages and disadvantages of the neoliberal approach to development.
+6. What can we expect to achieve from large UN international conferences, particularly those on poverty and hunger?
+7. Critically explore the gendered nature of poverty.
+8. Do the Millennium Development Goals on poverty and hunger take account of the alternative approach to these problems?
+9. In what ways has the Covid-19 pandemic impacted measures to reduce poverty and hunger?
+10. Can the current neoliberal order be amended to favour the poor and hungry?
