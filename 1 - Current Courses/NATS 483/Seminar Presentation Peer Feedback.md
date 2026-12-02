@@ -54,10 +54,15 @@
 **Wilson**
 **Content**
 - *What was the central question or argument, and how well was it supported?*
+	- Allergen reduction in Peanuts
+	- We can make some peanuts with reduced effects, but after enough time they may revert
 	- 
 
 - *Which idea or piece of evidence stood out to you, and why?*
-
+	- Objection of God's design - God made the peanut and the person, so why should we change them?
+		- They are naturally complete and *good*
+	- Not creating a new Eden, but a kind of in between
+	- 
 
 - *Where did it connect with (or challenge) course themes or other presentations?*
 
