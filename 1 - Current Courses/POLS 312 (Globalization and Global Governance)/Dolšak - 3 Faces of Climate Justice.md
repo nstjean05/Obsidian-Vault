@@ -30,4 +30,10 @@
 - Carbon pricing incentivizes using less carbon fuel, but it may simply make them more expensive, and drive the poor to worse alternatives
 	- This can be mitigated with revenue recycling (tax credits)
 	- BC found that revenue recycling corrected the regressive features of the provincial carbon tax by reducing income tax for low-income households and providing income tax credits
+- Cap and Trade
+	- Hard ceiling on how much you can pollute
+	- Able to trade carbon credits
+- Important to consider a fair transition from fossil fuels
+	- Stranded assets - assets that become unproductive before the end of their economic life
+	- Example: Coal mines that go bankrupt from new policies, and now they aren't being reclaimed/ecologically healed
 - 
