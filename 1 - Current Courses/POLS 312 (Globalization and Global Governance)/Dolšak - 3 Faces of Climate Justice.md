@@ -37,4 +37,16 @@
 	- Stranded assets - assets that become unproductive before the end of their economic life
 	- Example: Coal mines that go bankrupt from new policies, and now they aren't being reclaimed/ecologically healed
 - Decarbonization will create demand for EVs and solar, which require rare earth minerals
+	- DRC supplies 70% of world Cobalt
+- Uneven exposure to environmental risks
+- Costs may fall as economies of scale come online
+- Transportation sector is ~24% of global carbon emissions, so EVs have received significant subsidies
+	- 70% of rich people would have bought their EV without a credit
+- Distributed solar (on roofs) is ~38% of solar energy, whereas wind is about 1% distributed
+- Feed-in tariffs - utilities can buy electricity produced by a household
+- Adaptation to climate change is globally and regionally unequal
+	- Low-income neighbourhoods tend to have fewer trees
+- Disaster management depends on where one lives
+	- National Flood Insurance Program
+	- ~1/4 of NFIP-insured coastal structures are vacation properties
 - 
