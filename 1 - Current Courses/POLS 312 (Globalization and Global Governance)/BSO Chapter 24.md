@@ -1,5 +1,5 @@
 #AISummary
-## Chapter 24 — Environmental Issues
+## Chapter 24: Environmental Issues
 ### Framing Questions
 - Must globalization and development come at the expense of the physical environment?
 - Can state governments cooperate to protect the planet?
@@ -24,6 +24,7 @@
 	- Conservation of natural resources.
 	- Controlling pollution that crossed national borders.
 	- Protecting maritime resources and wildlife.
+	
 - Environmental issues gradually became more prominent as industrialization produced new forms of pollution and scientific understanding of global environmental problems increased.
 - **Major developments:**
 	- **1972 — UN Conference on the Human Environment (Stockholm):**
