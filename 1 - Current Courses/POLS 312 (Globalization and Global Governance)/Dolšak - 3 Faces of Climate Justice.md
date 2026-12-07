@@ -49,4 +49,8 @@
 - Disaster management depends on where one lives
 	- National Flood Insurance Program
 	- ~1/4 of NFIP-insured coastal structures are vacation properties
-- 
+## Conclusion
+- There is broad opposition to climate change policies, as low income households field the strain of costs
+- Intergenerational equity issues haven't been addressed
+	- Who has a seat at the policy table
+- Need to find a balance between making new clean energy farms, versus preserving the natural landscape

@@ -1,0 +1,245 @@
+#AISummary
+## Chapter 25: Global Health
+**Author:** Sophie Harman
+### Framing Questions
+- Can global health governance secure the world from health emergencies and pandemics?
+- Are health emergencies a bigger threat to people's everyday lives than access to basic primary health care?
+- Is global health more about protecting state interests than people's health?
+### 25.1 Introduction: Why Did Health Become a Global Issue?
+- Global health originally developed from public health efforts to control infectious diseases across borders, encourage scientific discovery, and establish standards for health care.
+- Health became a global issue for two main reasons:
+	- **War and state security:**
+		- Disease and poor hygiene have historically weakened armed forces and affected the outcomes of wars.
+		- Armed forces can spread diseases as they move between populations and across borders.
+		- The 1918 influenza pandemic demonstrated that disease could threaten state security on a scale comparable to or greater than war.
+		- War also destroys health systems and harms civilian populations.
+		- Organizations such as the International Committee of the Red Cross (ICRC) and the League of Nations helped establish international concern for protecting health during conflict.
+	- **Global trade and economic globalization:**
+		- As people and goods crossed borders more frequently, infectious diseases also spread internationally.
+		- States recognized the need for shared sanitation, hygiene, quarantine, and border regulations.
+		- Individual national responses were insufficient because disease could spread from one country to another.
+- Early international health initiatives included:
+	- International Sanitary Regulations (1903).
+	- Pan American Health Organization (1902).
+	- Office International d'Hygiène Publique (1907).
+- **International Health Regulations 2005 (IHR2005):**
+	- A legally binding international instrument intended to prevent and respond to the international spread of disease.
+	- Requires states to develop the capacity to detect, assess, and report public health events.
+	- Strengthens the WHO's role in coordinating international responses.
+	- Establishes common approaches to border health measures.
+	- Seeks to prevent unnecessary trade and travel restrictions during health emergencies.
+	- States may hesitate to report outbreaks if they fear economic punishment or restrictions on travel and trade.
+### 25.2 Global Health Governance
+- **Global health governance** refers to agreements and initiatives between states and non-state actors to control public health and infectious disease and protect people from health risks.
+- Global health governance is broader than pandemic prevention.
+	- Includes health systems, medical staffing, health financing, access to treatment, and everyday public health needs.
+#### 25.2.1 The World Health Organization and the United Nations
+- The **World Health Organization (WHO)** was established in 1948 and is the principal institution of global health governance.
+- The WHO consolidated earlier international health organizations and agreements into a global institution.
+- Its structure includes six regional offices and headquarters in Geneva.
+- **Main organizational bodies:**
+	- Secretariat: responsible for the WHO's day-to-day work and led by the Director-General.
+	- World Health Assembly (WHA): made up of member states and responsible for major decisions and the institutional agenda.
+	- Executive Board: provides direction and prepares the programme of work and budget.
+- The WHO's central goal is **Health for All**.
+	- Based on the principle that everyone has a right to the highest attainable standard of physical and mental health.
+	- Supports the right to health and universal health coverage.
+- The WHO governs through:
+	- Scientific and technical expertise.
+	- International health law and regulations.
+	- Disease surveillance and outbreak response.
+	- Guidance and support for national health systems.
+- **International health law** includes:
+	- International Health Regulations 2005.
+	- The right to health.
+	- The Framework Convention on Tobacco Control.
+- **Public Health Emergency of International Concern (PHEIC):**
+	- A declaration by the WHO Director-General that an event constitutes an international public health emergency.
+	- Intended to prompt immediate action by states.
+	- Examples include swine flu, polio, Ebola, Zika, Covid-19, and monkeypox.
+- **Vertical versus horizontal health priorities:**
+	- Vertical approaches focus on particular diseases or health issues.
+	- Horizontal approaches strengthen the general health systems needed to provide health care.
+	- Critics argue that the WHO and its donors often prioritize high-profile diseases over basic health infrastructure.
+- The WHO works with other UN bodies:
+	- UNICEF: child health.
+	- UN Women: gender and HIV/AIDS issues.
+	- UNFPA: sexual and reproductive health.
+	- UNAIDS: HIV/AIDS.
+	- ILO: health workers and workplace health and safety.
+- Global health initiatives are also connected to the Millennium Development Goals (MDGs) and Sustainable Development Goals (SDGs).
+- The WHO's work is affected by geopolitics.
+	- States may attempt to influence the organization based on their own political and economic interests.
+	- The WHO's technical and scientific role does not remove the political nature of global health.
+#### 25.2.2 The World Bank and International Financial Institutions
+- The World Bank and other international financial institutions became increasingly involved in health from the late 1980s.
+- Health is treated as an investment in economic development:
+	- A healthier population creates a more productive workforce.
+	- Poor health increases costs and can discourage foreign investment.
+- The World Bank provides financial assistance and increasingly influences global health priorities through technical support and financing mechanisms.
+- Its role expanded from disease-specific programmes to health systems and pandemic preparedness.
+- **Criticism of structural adjustment programmes:**
+	- During the late 1980s and early 1990s, World Bank and IMF loans often required economic reforms.
+	- These reforms encouraged privatization, trade liberalization, and reduced public spending.
+	- Cuts to public health services increased out-of-pocket health expenses.
+	- Poorer populations faced greater barriers to accessing health care.
+	- Critics argue that these policies weakened public health systems and increased inequality.
+- Although the World Bank and IMF moved away from some of these policies, concerns remain about private-sector influence and the future financing of health care.
+#### 25.2.3 Philanthropy and Public–Private Partnerships
+- Private actors play an important role in global health governance.
+- These include pharmaceutical companies, procurement organizations, philanthropic foundations, and private-sector service providers.
+- **Public–private partnerships** include:
+	- Global Fund to Fight AIDS, Tuberculosis and Malaria.
+	- Gavi, the Vaccine Alliance.
+- Philanthropic organizations such as the Rockefeller Foundation, Wellcome Trust, and Bill and Melinda Gates Foundation fund research, scientific innovation, and health programmes.
+- **Advantages of philanthropy:**
+	- Provides substantial financial resources.
+	- Can support innovation and risk-taking.
+	- Can draw political and public attention to neglected health issues.
+	- Is not directly constrained by electoral politics or parliamentary processes.
+- **Criticisms of philanthropy:**
+	- Philanthropists are not directly accountable to the populations affected by their decisions.
+	- Large donors can influence global health priorities according to their own interests.
+	- Institutions may hesitate to criticize major funders for fear of losing financial support.
+	- Concentrated private influence raises questions about legitimacy and democratic accountability.
+#### 25.2.4 Civil Society Organizations
+- Civil society organizations and NGOs are important participants in global health governance.
+- Four major forms of civil society activity:
+	- Humanitarian work during emergencies and conflicts, including organizations such as Médecins Sans Frontières, the ICRC, and Oxfam.
+	- Development and everyday health programmes, including nutrition and disease prevention.
+	- Community organizations that support health services through fundraising and voluntary work.
+	- Activist organizations that pressure states and institutions to protect health and human rights.
+- **HIV/AIDS activism:**
+	- ACT UP and South Africa's Treatment Action Campaign helped secure access to treatment for people living with HIV/AIDS.
+	- Activists challenged pharmaceutical pricing and pressured governments to act.
+- The People's Vaccine campaign sought to promote equal access to Covid-19 vaccines.
+- Civil society helps place affected populations at the centre of health policy.
+### 25.3 Health Financing and Vertical and Horizontal Approaches to Global Health
+- Global health is financed through:
+	- State investment.
+	- Private-sector financing and medical insurance.
+	- Out-of-pocket payments.
+	- Official development assistance (ODA).
+- **Development Assistance for Health (DAH)** refers to foreign aid directed toward health projects and programmes.
+- DAH is particularly important in low- and middle-income countries.
+- Donor-recipient relationships have been criticized because:
+	- Donors may impose priorities that do not reflect recipient countries' needs.
+	- Aid can come with conditions that limit national decision-making.
+	- Economic reforms attached to aid can weaken public health provision.
+- Donors increasingly describe their relationship with recipients as a partnership, but donor priorities continue to influence funding.
+- The WHO receives two main forms of funding:
+	- **Assessed contributions:** Required payments from member states, based on economic capacity.
+	- **Voluntary contributions:** Additional funding from states and private actors for specific projects.
+- Heavy reliance on voluntary contributions allows powerful donors to influence which health issues receive attention and funding.
+- **Horizontal approaches:**
+	- Focus on strengthening health systems and infrastructure.
+	- Include hospitals, health facilities, medical training, supply chains, and general access to health care.
+	- Provide the foundation for long-term public health.
+	- Often receive less funding than disease-specific programmes.
+- **Vertical approaches:**
+	- Focus on specific diseases or health issues, such as HIV/AIDS, polio, Ebola, and malaria.
+	- Often receive greater political attention and funding.
+	- Align with donor interests in preventing infectious diseases and security threats.
+- The imbalance between vertical and horizontal funding can leave countries with disease-specific programmes but weak underlying health systems.
+### 25.4 Global Health Security
+- **Global health security** emerged as an important concept after the Cold War.
+- It frames health, particularly infectious disease, as a potential threat to international peace, state stability, and human security.
+- Three major concerns:
+	- The spread of infectious diseases in a globalized world.
+	- The possibility of deadly pathogens being weaponized.
+	- The impact of disease on societies, economies, politics, and military capacity.
+- Global health security is connected to biosecurity, bioterrorism, and national security planning.
+#### 25.4.1 What or Who Is the Threat?
+- A central debate concerns what needs to be protected: states or individuals.
+- **Statist approach:**
+	- The state is the main referent object of security.
+	- Major health emergencies can threaten political stability, infrastructure, the economy, and state institutions.
+	- Focuses primarily on outbreaks, pandemics, and other major emergencies.
+- **Globalist approach:**
+	- Individuals and populations are the main objects of protection.
+	- Health security includes everyday threats such as inadequate access to health care and sexual and reproductive health services.
+	- Emphasizes universal health coverage, the right to health, and health as a global public good.
+- The HIV/AIDS crisis demonstrated how a security framework could attract political attention and funding.
+	- UN Security Council Resolution 1308 (2000) identified HIV/AIDS as a potential risk to international peace and security.
+	- The resolution focused partly on peacekeepers and the possibility of HIV spreading through conflict environments.
+	- Activism and civil society pressure were also important in making HIV/AIDS a major international issue.
+- **Biosecurity:** Measures addressing biological threats to national security.
+	- Includes deliberate biological attacks, laboratory accidents, food safety threats, and emerging infectious diseases.
+	- **Antimicrobial resistance (AMR)** is a major concern because microorganisms can become resistant to medicines such as antibiotics.
+	- The use of antibiotics in human medicine and agriculture contributes to resistance.
+	- A **One Health** approach recognizes the interconnectedness of human, animal, and environmental health.
+#### 25.4.2 The Securitization of Health
+- **Securitization** is the political process through which an issue is presented as a security threat and moved beyond ordinary political debate.
+- It involves:
+	- Identifying a threat.
+	- Identifying what or who needs protection.
+	- A securitizing actor presenting the issue as an urgent security concern.
+	- Political acceptance of exceptional measures to address the threat.
+- Health issues can receive more political attention when framed as security threats.
+- However, the process is political: what counts as a threat depends partly on how an issue is presented and received.
+- HIV/AIDS and Covid-19 demonstrate how health issues can become security concerns.
+#### 25.4.3 Do We Need to De-securitize Health?
+- Critics argue that securitization can distort global health priorities.
+- Security actors may prioritize state stability over the health needs of individuals.
+- Framing disease as a security threat can encourage:
+	- Racism and xenophobia.
+	- Discrimination against marginalized groups.
+	- Border restrictions and exclusion.
+	- Stigmatization of people associated with particular diseases.
+- Security-focused funding can further increase the imbalance between vertical disease programmes and horizontal health systems.
+- Some critics argue that health should be treated primarily as a public health and human rights issue rather than a security issue.
+### 25.5 Medicalization of Security
+- **Medicalization of security** describes the growing influence of medicine, medical professionals, and scientific expertise in international security.
+- Stefan Elbe identifies three developments:
+	- Insecurity is increasingly understood as a medical problem in international relations.
+	- Medical professionals play a greater role in world politics.
+	- Populations are secured through medical interventions.
+- Covid-19 demonstrated this development:
+	- Scientists and epidemiologists became important actors in security decisions.
+	- Genomic sequencing and vaccine development became strategic priorities.
+	- Protecting hospitals and health services became part of national security planning.
+- Medical and scientific expertise can become a source of international power.
+	- States with strong scientific sectors and vaccine production capacity gain strategic advantages.
+	- Pharmaceutical companies and universities become increasingly influential non-state actors.
+	- Unequal access to scientific resources can reinforce global inequalities.
+- Medicalization raises questions about accountability, ethical standards, and who controls access to important medical technologies.
+- **Case Study 25.2 — Covid-19 Vaccines and Intellectual Property Rights**
+	- Vaccine development was only one part of the response to Covid-19; equitable access was another.
+	- Vaccine distribution initially favoured wealthy countries, creating major inequalities between rich and poor states.
+	- **Vaccine nationalism** occurs when states prioritize their own populations by purchasing and stockpiling vaccine supplies.
+	- COVAX was established to pool resources and distribute vaccines more equitably.
+		- It aimed to provide enough doses to cover 20 per cent of each participating country's population.
+		- It struggled because wealthy states made separate bilateral deals and did not provide sufficient funding.
+	- Intellectual property rights and patents restrict the ability of poorer countries to manufacture patented vaccines.
+	- Pharmaceutical companies argue that patents encourage innovation by allowing investors to recover research costs.
+	- Health advocates argue that public funding already supports much of the research and that patents can make life-saving medicines unaffordable.
+	- The 2001 WTO decision on TRIPS allowed compulsory licensing in exceptional health emergencies, creating a possible route to generic medicines.
+	- South Africa and India supported a proposed TRIPS waiver for Covid-19 vaccines.
+### 25.6 Conclusion
+- Global health is inseparable from global politics.
+- Political interests determine which health issues receive funding, which populations are prioritized, and how international health threats are addressed.
+- Covid-19 exposed tensions between:
+	- National interests and international cooperation.
+	- Health security and the right to health.
+	- Disease-specific programmes and stronger general health systems.
+	- Pharmaceutical intellectual property and equitable access to treatment.
+- Global health governance includes international law, the WHO, states, financial institutions, private actors, NGOs, and scientific organizations.
+- Scientific and medical knowledge alone cannot solve global health problems.
+- The major obstacles are political: unequal resources, competing national interests, and the failure to prioritize health systems and access for all.
+### Opposing Opinions 25.1 — Global Health Security Is More About Protecting Powerful States Than Protecting People
+- **For:**
+	- Global health security is primarily statist and protects states, economies, and institutions from threats.
+	- Funding favours infectious diseases and emergencies that powerful states consider security risks.
+	- Health crises in poorer countries may receive less international attention when they do not threaten powerful states.
+	- Intellectual property protections can prioritize economic interests over affordable access to medicines.
+- **Against:**
+	- Global health security can protect individuals and populations, not just states.
+	- The right to health is embedded in WHO principles and international health governance.
+	- Health emergencies can challenge intellectual property protections when access to treatment becomes essential.
+	- The IHR2005 supports weaker states by strengthening surveillance and response capacity.
+### Chapter Questions
+1. Is global health security about protecting individuals or states from emerging health threats?
+2. What is meant by the securitization of health? Can you give an example of a health concern framed as a security issue?
+3. Does the right to health ensure better health for all?
+4. How does international health law, such as the International Health Regulations 2005, prevent and respond to pandemics?
+5. Should international institutions such as the WHO focus more on strengthening health systems than planning for future pandemics?
