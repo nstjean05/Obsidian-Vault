@@ -36,4 +36,5 @@
 - Important to consider a fair transition from fossil fuels
 	- Stranded assets - assets that become unproductive before the end of their economic life
 	- Example: Coal mines that go bankrupt from new policies, and now they aren't being reclaimed/ecologically healed
+- Decarbonization will create demand for EVs and solar, which require rare earth minerals
 - 
