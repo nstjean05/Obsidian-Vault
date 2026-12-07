@@ -27,4 +27,7 @@
 	- Increase energy costs
 - Low income households tend to spend a higher share of their monthly income on energy needs
 	- More energy per square foot
+- Carbon pricing incentivizes using less carbon fuel, but it may simply make them more expensive, and drive the poor to worse alternatives
+	- This can be mitigated with revenue recycling (tax credits)
+	- BC found that revenue recycling corrected the regressive features of the provincial carbon tax by reducing income tax for low-income households and providing income tax credits
 - 
