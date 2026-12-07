@@ -12,4 +12,19 @@
 	2. Uneven distribution of costs imposed by mitigation and adaptation policies
 	3. Uneven distribution of benefits of climate policies
 ## Distribution of Climate Impacts
+- Siting-luring-vulnerability framework
+	- Hazardous facilities and waste in low income neighbourhoods
+	- Low income prices in polluted areas lure low income households
+	- The poor tend to be more vulnerable to health risks
+- Low income communities are more vulnerable to climate impacts
+	- Often affects minority groups differently, and harder
+- Climate impacts will create an out-migration push from developing countries
+- Developed countries are responsible for accepting climate migrants, but this is very politically sensitive
+## Costs of Mitigation and Adaptation Policies
+- Mitigation - Command and Control regulations
+	- Market based policies
+		- Carbon Tax
+	- Increase energy costs
+- Low income households tend to spend a higher share of their monthly income on energy needs
+	- More energy per square foot
 - 
