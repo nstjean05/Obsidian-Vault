@@ -1,6 +1,5 @@
 #AISummary
 ## Chapter 25: Global Health
-**Author:** Sophie Harman
 ### Framing Questions
 - Can global health governance secure the world from health emergencies and pandemics?
 - Are health emergencies a bigger threat to people's everyday lives than access to basic primary health care?
