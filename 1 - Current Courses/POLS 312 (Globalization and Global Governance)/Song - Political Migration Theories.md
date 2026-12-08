@@ -203,4 +203,17 @@ Ch 14 Normalization
 	7. Many to many
 	8. Complex relationship types
  - 2.4 Check integrity constraints
- - 
+
+
+- Step 4.2 - Which file organization or structure do you need to choose?
+- Primary, clustering, and secondary indexes
+
+- Denormalization
+- Using the above data list the results from the following operation
+	- Outer join
+- Functional dependencies
+- Determine if your 3NF is also BCNF
+- ER diagram conversion to relational schema
+- ANSI-SPARC
+- 2 or 3 advanced SQL statements
+- 
