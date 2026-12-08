@@ -135,3 +135,72 @@
 - Song argues that collective self-determination provides a more promising foundation for immigration control
 - A legitimate justification must identify the relevant political collective, establish its territorial rights, and explain why its interests can outweigh migrants' claims
 - The central challenge is balancing a people's right to govern itself with the moral claims and basic rights of people seeking to migrate
+
+Ch 12: ER Modelling
+- Able to draw ER diagrams with 2-3 kinds of notation
+	- Crow's Foot
+	- UML
+	- Chen
+Ch 13 EER Modelling
+- Class
+	- Superclass
+	- Subclass
+- Generalization
+- Specialization
+- Participation Constraint
+	- Total participation
+	- Partial participation
+- Disjoint constraint: disjoint or non disjoint
+	- Disjoint rule
+	- Overlap rule
+
+Ch 14 Normalization
+- Process of normalization
+	- UNF
+	- 1NF
+	- 2NF
+	- 3NF
+- Able to normalize from UNF to 3NF
+- Boyce-Codd Normal Form (BCNF)
+- Not going to ask about advanced normalization
+	- But be able to tell if it's BCNF or not
+- Definition of normalization
+- Purpose of normalization
+- Anomalies
+	- Insertion
+	- Deletion
+	- Update
+- Functional Dependency
+	- Full dependency
+	- Partial dependency
+	- Transitive dependency
+ Ch 16/7/8
+ - Three main phases
+	 - Conceptual DB design
+	 - Logical
+	 - Physical
+- Identify which phase
+- Conceptual model using ER model
+- Step 1: Build conceptual data model
+	- 1.1 Identify entity types
+	- 1.2 Identify relationship type
+	- 1.3
+	- 1.4
+	- 1.5
+- Step 2: Build and validate data model
+	- 2.1 Definte relations
+	- 2.2
+	- 2.3
+	- 2.4
+- Step 2.1 Derive relations for logical data model
+	- Follow the rules in the following order
+	1. Strong entity types
+	2. **Weak entity types**
+	3. One to many (binary)
+	4. One to one (binary)
+	5. One to one (recursive)
+	6. Superclass/subclass
+	7. Many to many
+	8. Complex relationship types
+ - 2.4 Check integrity constraints
+ - 
