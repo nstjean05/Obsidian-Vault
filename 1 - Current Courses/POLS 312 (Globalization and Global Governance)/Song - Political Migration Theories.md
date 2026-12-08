@@ -13,9 +13,9 @@
 	- Political membership is especially important because it determines access to other social goods
 	- Existing members of a political community generally decide who may become a member
 #### Walzer's Three Analogies
-- **Neighborhoods**
-	- Neighborhoods generally allow people to move in and out, subject to market constraints
-	- States should not operate like neighborhoods because they have responsibilities for members' security, welfare, and culture
+- **Neighbourhoods**
+	- Neighbourhoods generally allow people to move in and out, subject to market constraints
+	- States should not operate like neighbourhoods because they have responsibilities for members' security, welfare, and culture
 	- Without immigration controls, communities may struggle to preserve their distinctive character
 - **Clubs**
 	- Clubs establish admission requirements and can decide who becomes a member
