@@ -1,0 +1,1 @@
+- Final will not include chapter 6
