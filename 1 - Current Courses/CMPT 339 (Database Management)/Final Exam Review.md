@@ -21,4 +21,24 @@
 # Chapter 2: Database Environment
 ## Key Terms
 - **ANSI-SPARC 3-Level Architecture**
-- **Datat**
+	- External Level
+		- User view of the DB
+	- Conceptual Level
+		- Logical view of the DB
+		- Describes *what* data is stored in the DB and its relationships
+		- Entities, attributes, relationships, constrains, security and integrity, etc.
+	- Internal Level
+		- Physical representation of the DB on the computer
+		- Described *how* the data is stored in the DB
+		- Storage space allocation, record placement, compression, etc.
+![245](Pasted%20image%2020261209154500.png)
+- **Data Independence**
+	- Each layer of the ANSI-SPARC should be independent of chang
+- **Data Definition Language (DDL)**
+	- Logical Data Independence
+	- Physical Data Independence
+- **Data Manipulation Language (DML)**
+	- Procedural
+	- Non-procedural
+- **File-Server vs. Client-Server**
+- 
