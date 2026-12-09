@@ -1,1 +1,70 @@
 - Final will not include chapter 6
+### Chapter 1
+- Goal
+	- Feel and terminology
+	- Depth
+	- Use internet as example
+- Overview
+	- Internet
+	- Protocol
+	- Network Edge
+	- Core
+	- etc.
+	- How can a packet move through the network
+- Nuts and bolts view of the internet
+- Hosts
+- end systems
+- network apps
+- Comms
+- Network of networks
+- Protocols
+	- TCP/IP/HTTP
+- Internet standards
+	- RFC
+	- IETF
+- Infrastructure
+- **Packet Switching**
+	- Store and forward
+	- Buffering
+	- Queuing and Loss
+- Network core functions
+	- Porting(?) and forwarding
+- Circuit switching FDM TDM
+- **4 Types of delay**
+	- Processing queueing transmission propagation
+- Real internet delays
+	- Going from one state to another
+### Chapter 2 Application
+- Top layer
+- HTTP
+- FTP
+- What is a network app?
+- Software written on devices to use the network core
+- Client Server vs. Peer to Peer models
+- Server
+	- Always on
+	- Permanent IP
+	- Data centres for scaling
+- Peer
+	- Communicate with server
+	- May be connected intermittently
+	- Dynamic IP maybe
+	- Don't communicate directly with one another
+- Self-Scalability
+	- New peers bring new service capacity, as well as new service demands
+- How do we create a network app?
+- Socket programming (.py library)
+### Chapter 3 Transport
+- 2nd Layer
+- Connectionless Transport
+	- TCP vs. UDP
+- Logical communication between apps
+- Host uses IP address and port numbers to direct segments to the appropriate sockets
+	- Source and destination port numbers
+- UDP
+	- No frills
+	- **Connectionless**
+		- No handshake ahead of time
+	- Streaming media
+	- **Checksum** - 3 steps
+- Principles of Reliable data transfer
