@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "512efe13e0677fa9",
+        "id": "c2bd2462d020b9fa",
         "type": "tabs",
         "children": [
           {
-            "id": "6fd37f6556132432",
+            "id": "8aa62206b6565c57",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -172,10 +172,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "6fd37f6556132432",
+  "active": "8aa62206b6565c57",
   "lastOpenFiles": [
-    "1 - Current Courses/CMPT 339 (Database Management)/Final Exam Review.md",
+    "1 - Current Courses/CMPT 339 (Database Management)/Midterm Final.md",
+    "1 - Current Courses/CMPT 339 (Database Management)/Midterm Topics.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Final Class Review.md",
+    "1 - Current Courses/POLS 312 (Globalization and Global Governance)/Final Exam.md",
+    "1 - Current Courses/CMPT 339 (Database Management)/Final Exam Review.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 2 - Application Layer.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 1 - Computer Network and the Internet.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 3 - Transport Layer.md",
@@ -197,11 +200,8 @@
     "1 - Current Courses/POLS 312 (Globalization and Global Governance)/Brooks - Activism.md",
     "1 - Current Courses/POLS 312 (Globalization and Global Governance)/Fattor - After the Fall of Cesar.md",
     "1 - Current Courses/POLS 312 (Globalization and Global Governance)/BS Chapter 28.md",
-    "1 - Current Courses/POLS 312 (Globalization and Global Governance)/UN - R2P (2025).md",
     "z. Images/Pasted image 20261114143503.png",
-    "README.md",
     "Untitled.base",
-    "Untitled 3.md",
     "z. Images/Pasted image 20261114141242.png",
     "z. Images/Pasted image 20261114121910.png",
     "z. Images/Pasted image 20261114120326.png",
