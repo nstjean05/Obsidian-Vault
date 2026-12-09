@@ -85,4 +85,3 @@
 ### Chapter 6 Link Layer
 - Broadcasting and working with different channels
 - **Multiple Access Protocols**
-- 
