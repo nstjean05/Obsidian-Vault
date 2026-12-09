@@ -15,6 +15,8 @@
 #### General Notes
 - **File-Based Approach**
 	- Data is stored in separate files
+	- Digital filing system
+	- Each program defines and manages its own data
 
 
 
