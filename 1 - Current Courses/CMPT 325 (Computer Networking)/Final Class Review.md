@@ -67,4 +67,22 @@
 		- No handshake ahead of time
 	- Streaming media
 	- **Checksum** - 3 steps
-- Principles of Reliable data transfer
+- Principles of **reliable data transfer**
+- Acknowledgements
+- What kinds of tools can we use to ensure reliable data transfer
+	- Sequence numbers
+	- Timers
+	- Checksum
+	- etc.
+### Chapter 4/5 Network Layer
+- Data Plane (4) and control plane (5)
+- Data:
+	- Pre router functions
+- Control:
+	- Network wide logic to control how a datagram is routed
+- Router architecture overview
+	- Routing and management vs forwarding
+### Chapter 6 Link Layer
+- Broadcasting and working with different channels
+- **Multiple Access Protocols**
+- 
