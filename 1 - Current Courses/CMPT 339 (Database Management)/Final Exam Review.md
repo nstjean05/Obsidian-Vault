@@ -33,10 +33,14 @@
 		- Storage space allocation, record placement, compression, etc.
 ![245](Pasted%20image%2020261209154500.png)
 - **Data Independence**
-	- Each layer of the ANSI-SPARC should be independent of chang
+	- Each layer of the ANSI-SPARC should be independent of changes made to the others
 - **Data Definition Language (DDL)**
 	- Logical Data Independence
+		- External changes should not affect the conceptual schema
+		- Ex. Apps shouldn't need to be rewritten
 	- Physical Data Independence
+		- Internal changes shouldn't affect conceptual or schema
+		- 
 - **Data Manipulation Language (DML)**
 	- Procedural
 	- Non-procedural
