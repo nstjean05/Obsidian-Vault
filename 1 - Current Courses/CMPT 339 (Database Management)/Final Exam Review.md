@@ -437,4 +437,44 @@
 	2. Logical --> Relational, keys, normalization
 	3. Physical --> DBMS, indexes, file org, security
 2. Know how to draw an ER diagram from a scenario
-3. Think throught he process to remember the general order of creation of a DBMS
+3. Think through he process to remember the general order of creation of a DBMS
+# Chapter 19 - Monitoring and Tuning the Operational System
+- **Denormalization**
+	- Definition
+		- Storing redundant data to avoid a join
+	- Advantages
+		- Read-heavy workload
+		- Maintenance plan
+	- Disadvantages
+		- Write-heavy workload
+		- If the sync of copies hasn't been worked out
+- **Step 7**
+	4. Duplicating attributes in `*:*` relationships to reduce joins
+	5. Introduce repeating groups
+	6. Creating extract tables
+	7. **Partitioning relations**
+		- Splitting one table into smaller pieces for performance and manageability
+		- Horizontal partitioning
+			- Split a table by rows
+			- Same columns, different subset of rows
+		- Vertical partitioning
+			- Split a table by columns
+			- Each partition holds a different subset of columns, and every partition keeps the primary key
+		- Advantages
+			- Faster queries
+			- Load balancing
+			- Availability
+		- Disadvantages
+			- Queries that need data from several partitions get slower and complex
+			- Data integrity
+			- Data duplication
+			- Complexity of design and admin
+- **Maintaining data integrity**
+	- Triggers
+		- Routines that fire automatically whenever a table event occurs
+	- Transactions
+		- Logical unit of work that either fully completes (commits) or is fully undone (rolled back)
+	- Batch Reconciliation
+		- A scheduled job that recalculates redundant or derived data overnight, fixing any mismatches
+- **Step 8**
+	- Monitor and tune operational system
