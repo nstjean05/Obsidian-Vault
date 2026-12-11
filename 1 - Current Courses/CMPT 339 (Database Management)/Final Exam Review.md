@@ -201,5 +201,11 @@
 	- Defines a relation consisting of the tuples that are in relation R, but not in S
 ![297](Pasted%20image%2020261210200227.png)
 - Intersection R ∩ S (e.g., Πcity(Branch) ∩ Πcity(PropertyForRent))
+	- Defines a relation consisting of the set of all tuples that are in both R and S
+	- Relations must be union-compatible
+![273](Pasted%20image%2020261210202430.png)
 - Cartesian Product R X S
+	- Defines a relation that is the concatenation of every tuple of relation R with every tuple of relation S
+![266](Pasted%20image%2020261210202504.png)
 - Division R ÷ S
+	- Defines a relation over the attributes C that consists of a set of tuples from R that match combination of every tuple in S
