@@ -310,14 +310,44 @@
 ![269](Pasted%20image%2020261210221950.png)
 # Chapter 13 - Enhanced ER Modelling
 - **Class**
-	- An entity defini
+	- An entity definition, of two types:
 	- Superclass
+		- An entity type that includes one or more distinct subgroupings of its occurrences
 	- Subclass
+		- A distinct subgrouping of occurrences of an entity type
+	- Superclass/Subclass is a 1:1 relationship
+	- Not all members of a superclass need to be a member of a subclass
 - **Generalization**
+	- Bottom-up
+	- Process of minimizing differences between entities by identifying common characteristics
 - **Specialization**
+	- Top-down
+	- Process of maximizing differences between members of an entity by identifying distinguishing characteristics
 - **Participation Constraint**
-	- Total
-	- Partial
+	- Determines whether every member in a superclass must participate as a member of a subclass (can it be a `0..*` relationship?)
+		- Total
+			- Each instance of a superclass must be an instance of at least one subclass
+		- Partial
+			- An instance of a superclass doesn't have to be an instance of any of the subclasses
 - **Disjoint Constraint**
+	- Relationship between members of subclass, indicating whether members of a superclass can be a member of one or more subclasses.
 	- Disjoint Rule
+		- If an instance of a superclass is a member of any subclass, then it cannot be a member of more than one subtype.
 	- Overlap Rule
+		- If an instance of a superclass is a member of any subclass, then it can be a member of more than one subtype
+# Chapter 14 - Normalization
+- **Normalization**
+- **Anomalies**
+	- Insertion
+	- Deletion
+	- Update
+- **Functional Dependency**
+	- Full
+	- Partial
+	- Transitive
+- **Process of Normalization**
+	- UNF
+	- 1NF
+	- 2NF
+	- 3NF
+- **BCNF**
