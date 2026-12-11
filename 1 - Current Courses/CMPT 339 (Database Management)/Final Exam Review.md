@@ -297,4 +297,27 @@
 	- M:N --> Many to many
 	- 1:1 --> One to one relationship
 - **UML Diagram**
-	- 
+	- Entity in first row, attributes subsequently, and bottom shows operations/methods
+	- Each side of relationship gets the `_.._` format
+		- Shows minimum to maximum values
+	- 0 --> None
+	- 1 --> One
+	- `*` --> Many
+	- Examples
+		- `0..*` Zero to many
+		- `1..*` One to many
+		- `1..1` One to one
+![269](Pasted%20image%2020261210221950.png)
+# Chapter 13 - Enhanced ER Modelling
+- **Class**
+	- An entity defini
+	- Superclass
+	- Subclass
+- **Generalization**
+- **Specialization**
+- **Participation Constraint**
+	- Total
+	- Partial
+- **Disjoint Constraint**
+	- Disjoint Rule
+	- Overlap Rule
