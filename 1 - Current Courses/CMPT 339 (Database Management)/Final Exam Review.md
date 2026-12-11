@@ -187,10 +187,19 @@
 # Chapter 5 - Relational Algebra
 - Selection σpredicate (R)
 	- Works on a single relation **R**
-	- Defines a relation that contains only the 
+	- Defines a relation that contains only the tuples of R that satisfy the condition (predicate)
+![214](Pasted%20image%2020261210195721.png)
 - Projection Π(col1, . . . , coln(R)
+	- Works on a single relation **R**
+	- Defines a relation that contains a vertical subset or R
+	- Extracts the values of specified attributes and eliminates duplicates
+![203](Pasted%20image%2020261210195817.png)
 - Union R ∪ S (e.g., Πcity(Branch) ∪ Πcity(PropertyForRent))
-- Set Difference R – S (e.g., Πcity(Branch) – Πcity(PropertyForRent))
+	- Union of two relations R and S define a relation that contains all the tuples of R, or S, or both R and S, with duplicate tuples being eliminated
+![309](Pasted%20image%2020261210200114.png)
+- Set Difference R – S (e.g., Πcity(Branch) –Πcity (PropertyForRent))
+	- Defines a relation consisting of the tuples that are in relation R, but not in S
+![297](Pasted%20image%2020261210200227.png)
 - Intersection R ∩ S (e.g., Πcity(Branch) ∩ Πcity(PropertyForRent))
 - Cartesian Product R X S
 - Division R ÷ S
