@@ -39,10 +39,14 @@
 		- External changes should not affect the conceptual schema
 		- Ex. Apps shouldn't need to be rewritten
 	- Physical Data Independence
-		- Internal changes shouldn't affect conceptual or schema
-		- 
+		- Internal changes shouldn't affect conceptual or external schemas
 - **Data Manipulation Language (DML)**
 	- Procedural
+		- Allows user to tell system exactly how to manipulate data
 	- Non-procedural
-- **File-Server vs. Client-Server**
-- 
+		- Allows user to state what data is needed, rather than how it is to be retrieved
+# Chapter 3 - Database Architectures & Web
+- **File-Server**
+	- Distributed processing across workstations on the 
+![328](Pasted%20image%2020261210163047.png)
+- **Client-Server**
