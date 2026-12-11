@@ -285,5 +285,16 @@
 	- Fan Traps
 		- If two related entities aren't directly connected, and the indirect pathway that connects them includes two `1:*` relationships that fan out from a central entity
 	- Chasm Traps
-- Be able to draw Er diagrams with two notations
-- 
+		- Properties that exist, but which don't have a relationship connecting to them
+- Be able to draw ER diagrams with two notations
+	- In both, remember to jump across when applying
+- **Chen Diagram**
+	- Rectangle for entities
+	- Diamond for relationships
+	- Ovals for attributes
+	- 1 --> Can have at most one
+	- M --> Can have many
+	- M:N --> Many to many
+	- 1:1 --> One to one relationship
+- **UML Diagram**
+	- 
