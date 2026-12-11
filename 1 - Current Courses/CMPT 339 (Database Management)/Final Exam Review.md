@@ -92,18 +92,30 @@
 	- Massive ordered store of data, bringing in data from many disparate parts of the organization
 	- Subject oriented, integrated, time-variant, and non-volatile
 - **Data Lake**
-	- 
+	- Raw unstructured store of data
 - **Lakehouse**
+	- Low cost storage of a lake, with data management, retaining ACID
+		- Atomicity, Consistency, Isolation, Durability
 - **Cloud Computing**
 	- SaaS
-		- Software
+		- Software as a Service
+		- Software and data hosted in the cloud, accessed via a web browser
+		- Provider manages everything
 	- PaaS
-		- Platform
+		- Platform as a Service
+		- Build and deploy apps on a platform
+		- Provider manages infrastructure
 	- IaaS
-		- Infrastructure
+		- Infrastructure as as Service
+		- Raw compute, storage, and networking on demand
+		- You manage OS and up
 - **Cloud-Based DBs**
 	- DaaS
+		- Data as a Service
+		- Provides data via APIs
 	- DBaaS
+		- Database as a Service
+		- Provides a fully managed database which customers can then feed data/apps into
 - **5 DBaaS Architectures**
 	1. Separate Servers
 	2. Shared server, separate DB server process
@@ -112,4 +124,6 @@
 	5. Shared DB, shared schema
 - **Oracle Architecture**
 	- Logical Structure (Schema)
+		- Blueprint for how data is organized, related, and constrained
 	- Physical Structure (Datafiles)
+		- 
