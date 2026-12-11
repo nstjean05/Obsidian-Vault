@@ -355,11 +355,29 @@
 		- If A and B are attributes of a relation, then B is fully functionally dependent on A, if B is functionally dependent on A, but not a subset of A
 		- Ex. staffNo --> branchNo
 	- Partial
-		- If there is some attribute that can be removed from A, yet the depend
+		- If there is some attribute that can be removed from A, yet the dependency holds
+		- Ex. staffNo, staffName --> branchNo
+			- Can remove staffNo or staffName and the function still works
 	- Transitive
+		- Where A, B, and C are attributes of a relation such that if A --> B --> C, then C is transitively dependent on A via B
+		- Given than A is not functionally dependent on B or C (circular dependency)
+		- Ex. staffNo --> staffName, position, branchNo, bAddress
+		- branchNo --> bAddress
+		- branchNo --> bAddress exists on staffNo via branchNo
 - **Process of Normalization**
 	- UNF
+		- A table containing one or more repeating groups
+![350](Pasted%20image%2020261210225853.png)
 	- 1NF
+		- A relation in which the intersection of each row and column contains only one value (atomic)
+![340](Pasted%20image%2020261210225758.png)
 	- 2NF
+		- Fully functionally dependent
+			- If A and B are attributes of a relation
+			- B is fully dependent on A if B is functionally dependent on A but not any proper subset of A
+![332](Pasted%20image%2020261210225811.png)
 	- 3NF
+		- Based on *transitive dependency*
+		- No non-primary-key attribute can be transitively dependent on the primary key
+![339](Pasted%20image%2020261210225951.png)
 - **BCNF**
