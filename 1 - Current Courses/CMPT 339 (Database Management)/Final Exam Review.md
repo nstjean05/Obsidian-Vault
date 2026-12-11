@@ -66,12 +66,33 @@
 	- Software for machine to machine interaction over a network
 	- Supports B2B integrations, sharing business logic, data, etc.
 - **SOA**
-	- Service Oriented Architecture
+	- Service Oriented Architectures - principles businesses should follow for building applications
+		- Loose Coupling
+			- Services designed to interact loosely
+		- Reusability
+			- Logic that can potentially be reused is designed as a separate service
+		- Autonomy
+			- Services have control over the logic they encapsulate, and not be dependent on other services
+		- Etc.
 - **Distributed DBMS**
+	- Software to manage a distributed DB, making the distribution of data over the network transparent to users
 - **Distributed Processing**
+	- Central DB that can be accessed over a network
+		- DDBMS --> Data is physically distributed across a number of sites on the network
+		- Dist. Proc. --> Data is central, only the processing and access is distributed
 - **NoSQL**
+	- **N**ot **O**nly **SQL**
+	- Family of DB systems without using the relational-table model
+	- Includes strange things like:
+		- Graph DBs (social networks)
+		- Column-Family DBs (write-heavy work)
+		- Document DBs (JSON, product catalogues)
+		- Key-Value DBs (fast read/write --> Caching)
 - **Data Warehouse**
+	- Massive ordered store of data, bringing in data from many disparate parts of the organization
+	- Subject oriented, integrated, time-variant, and non-volatile
 - **Data Lake**
+	- 
 - **Lakehouse**
 - **Cloud Computing**
 	- SaaS
