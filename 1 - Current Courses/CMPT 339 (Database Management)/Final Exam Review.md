@@ -387,7 +387,54 @@
 	- Conceptual DB Design
 	- Logical DB Design
 	- Physical Db Design
-### Conceptual ER Model
+### Conceptual DB Design for ER Model
 1.1 - Identify entity types
 1.2 - Identify relationship types
-1.3 - Identify and associate attributes with entity or relationship 
+1.3 - Identify and associate attributes with entity or relationship types
+1.4 - Determine attribute domains
+1.5 - Determine candidate, primary, and alternate key attributes
+1.6 - Consider use of enhanced modelling concepts
+1.7 - Check model for redundancy
+1.8 - Validate conceptual model against user transactions
+1.9 - Review conceptual data model with user
+### Logical DB Design for Relational Model
+2.1 - Derive relations for logical data model
+- Follow the rules in the following order:
+	1. Strong entity types
+	2. Weak entity types
+	3. One-to-many (1:*) binary relationship types
+	4. One-to-one (1:1) binary relationship types
+	5. One-to-one (1:1) recursive relationships
+	6. Superclass/subclass relationship types
+	7. Many-to-many (*:*) binary relationship types
+	8. Complex relationship types
+	9. Multi-valued attributes
+2.2 - Validate relations using normalization
+2.3 - Validate relations against user transactions
+2.4 - Define integrity constraints
+- Required data
+- Attribute domain constraints
+- Multiplicity
+- Entity integrity
+- Referential integrity (Case 5)
+- General constraints
+2.5 - Review logical data model with user
+2.6 - Merge logical data models into global model
+2.7 - Check for future growth
+### Physical DB Design for Relational DBs
+3.1 - Design base relations
+3.2 -  Design representation of derived data
+3.3 - Design general constraints
+4.1 - Analyze transactions
+4.2 - Choose file organizations
+4.3 - Choose indexes
+4.4 - Estimate disk space requirements
+5 - Design user views
+6 - Design security mechanisms
+### Key Takeaways
+1. Three main phases
+	1. Conceptual --> ER model
+	2. Logical --> Relational, keys, normalization
+	3. Physical --> DBMS, indexes, file org, security
+2. Know how to draw an ER diagram from a scenario
+3. Think throught he process to remember the general order of creation of a DBMS
