@@ -478,3 +478,76 @@
 		- A scheduled job that recalculates redundant or derived data overnight, fixing any mismatches
 - **Step 8**
 	- Monitor and tune operational system
+# Exam Practice Questions
+![](Pasted%20image%2020261210233505.png)
+- What is the result of the following SELECT statement?
+- Write an SQL statement to CREATE a view…
+- Write an SQL statement to calculate …
+- How many rows will be deleted by the following SQL statement?
+![](Pasted%20image%2020261210233932.png)
+- Using the above data, list the results fro the following relational algebra operations:
+- ΠName, Address (Customer RIGHT OUTER JOIN Order)
+![](Pasted%20image%2020261210233956.png)
+- Each tag may have many products. True/False
+
+- Create a function (or trigger or procedure) that  
+does something…  
+
+- Using the following relation (……), answer, Questions …….  
+- Is B functionally dependent on A, A --> B  ?__________ yes/no 
+
+![](Pasted%20image%2020261210234131.png)
+- Using the above form, generate 1NF, 2NF, and 3Nf.  
+- Is your 3NF a BCNF (Boyce-Codd Normal Form)?Explain your answer.  
+
+
+• Convert the following ER diagram to a logical  
+relational model (database schema).  
+46
+
+Possible Long-Answer Questions  
+• Describe the ANSI-SPARC three-level architecture  
+using a diagram. Indicate two different kinds of  
+data independence in the diagram. Why are most  
+modern commercial DBMSs based on this  
+architecture?  
+47
+
+Possible Long-Answer Questions  
+• Using the UML notation, create a single ER model  
+for the following descriptions:  
+• (a) A large organization has……  
+• (b) Each …… has a unique ……  
+• (c) Each ……. has ……  
+• Provide any assumptions necessary to support your  
+model. Clearly indicate multiplicity (both cardinality  
+and participation) for each entity type. Indicate also  
+a primary key for each entity type.  
+48
+
+Possible Long-Answer Questions  
+• Using the UML notation, extend and create a single  
+EER model based on your ER model you created for  
+the previous question (Question 3) by introducing  
+specialization/generalization concepts with the  
+following:  
+49
+
+Possible Long-Answer Questions  
+• Using the Chen/Crow’s feet notation, create a  
+single ER model for the following descriptions:  
+50
+
+Possible Long-Answer Questions  
+• What is normalization? Explain why we use it with  
+examples.  
+• What is denormalization? Explain why we use it  
+with examples.  
+51
+
+PostgreSQL Questions  
+• Write each statement in PostgreSQL, using the  
+following tables:  
+• List … (you need to write a SQL statement in  
+Postgre SQL, not the result.)  
+• Write a function or trigge
