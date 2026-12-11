@@ -500,54 +500,26 @@ does something…
 - Using the above form, generate 1NF, 2NF, and 3Nf.  
 - Is your 3NF a BCNF (Boyce-Codd Normal Form)?Explain your answer.  
 
+![](Pasted%20image%2020261210234155.png)
+- Convert the following ER diagram to a logical relational model (database schema).  
 
-• Convert the following ER diagram to a logical  
-relational model (database schema).  
-46
 
-Possible Long-Answer Questions  
-• Describe the ANSI-SPARC three-level architecture  
-using a diagram. Indicate two different kinds of  
-data independence in the diagram. Why are most  
-modern commercial DBMSs based on this  
-architecture?  
-47
+- Describe the ANSI-SPARC three-level architecture using a diagram. Indicate two different kinds of data independence in the diagram. Why are most modern commercial DBMSs based on this architecture?  
 
-Possible Long-Answer Questions  
-• Using the UML notation, create a single ER model  
-for the following descriptions:  
-• (a) A large organization has……  
-• (b) Each …… has a unique ……  
-• (c) Each ……. has ……  
-• Provide any assumptions necessary to support your  
-model. Clearly indicate multiplicity (both cardinality  
-and participation) for each entity type. Indicate also  
-a primary key for each entity type.  
-48
+- Using the UML notation, create a single ER model for the following descriptions:  
+	- (a) A large organization has……  
+	- (b) Each …… has a unique ……  
+	- (c) Each ……. has ……  
+- Provide any assumptions necessary to support your   model. Clearly indicate multiplicity (both cardinality   and participation) for each entity type. Indicate also   a primary key for each entity type.  
 
-Possible Long-Answer Questions  
-• Using the UML notation, extend and create a single  
-EER model based on your ER model you created for  
-the previous question (Question 3) by introducing  
-specialization/generalization concepts with the  
-following:  
-49
+- Using the UML notation, extend and create a single EER model based on your ER model you created for the previous question (Question 3) by introducing specialization/generalization concepts with the following:  
 
-Possible Long-Answer Questions  
-• Using the Chen/Crow’s feet notation, create a  
-single ER model for the following descriptions:  
-50
+- Using the Chen/Crow’s feet notation, create a single ER model for the following descriptions:  
 
-Possible Long-Answer Questions  
-• What is normalization? Explain why we use it with  
-examples.  
-• What is denormalization? Explain why we use it  
-with examples.  
-51
+- What is normalization? Explain why we use it with examples.  
+- What is denormalization? Explain why we use it with examples.
 
-PostgreSQL Questions  
-• Write each statement in PostgreSQL, using the  
-following tables:  
-• List … (you need to write a SQL statement in  
-Postgre SQL, not the result.)  
-• Write a function or trigge
+**PostgreSQL Questions**  
+- Write each statement in PostgreSQL, using the following tables:  
+- List … (you need to write a SQL statement in PostgreSQL, not the result.)
+- Write a function or trigger
