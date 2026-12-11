@@ -153,17 +153,44 @@
 - **Relational Keys**
 	- Super-key
 		- An *attribute* that uniquely identifies a *tuple*
+		- Can include unnecessary attributes
 	- Candidate Key
-		- A *superkey* such that no proper
+		- The smallest set of attributes that can identify every row in a table
 	- Primary Key
+		- A key consisting of more than one attribute
 	- Alternate Key
+		- Candidate keys that aren't selected as primary key
 	- Foreign Key
+		- An attribute (or set of them) within one relation that matches the candidate key of some (possibly the same) relation
 	- Null
+		- Represents a value which is unknown or n/a for a tuple
+		- Used for incomplete data, shows the absence of a value
 - **Integrity Constraints**
 	- Entity Integrity
+		- In a base relation, no attribute of a primary key can be NULL
 	- Referential Integrity
+		- If a foreign key exists, either foreign key value must match a candidate key value in its home relation
+		- OR the foreign key value must be wholly NULL
 - **Base Relation**
+	- Foundational table to store raw data
 - **View**
 	- Characteristics
+		- A virtual relation that is produced from a subset of the database
+		- Can change dynamically
 	- Purpose
+		- Security - not all users can see all views
+		- Access data in a customized way for different workflows
+		- Simplify complex operations
 	- Updating
+		- All updates to a base relation should be reflected in all views that reference it
+		- The underlying base relation's values should change, if a someone using a view changes them
+# Chapter 5 - Relational Algebra
+- Selection σpredicate (R)
+	- Works on a single relation **R**
+	- Defines a relation that contains only the 
+- Projection Π(col1, . . . , coln(R)
+- Union R ∪ S (e.g., Πcity(Branch) ∪ Πcity(PropertyForRent))
+- Set Difference R – S (e.g., Πcity(Branch) – Πcity(PropertyForRent))
+- Intersection R ∩ S (e.g., Πcity(Branch) ∩ Πcity(PropertyForRent))
+- Cartesian Product R X S
+- Division R ÷ S
