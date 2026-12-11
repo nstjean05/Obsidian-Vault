@@ -337,13 +337,25 @@
 		- If an instance of a superclass is a member of any subclass, then it can be a member of more than one subtype
 # Chapter 14 - Normalization
 - **Normalization**
+	- Define relations so that each relation is about one kind of thing
 - **Anomalies**
+	- Relations with redundant information may suffer from update anomalies
 	- Insertion
+		- Issues when inserting information to the DB for the first time
 	- Deletion
+		- Issues when the data is deleted
+			- When attempting to delete and being stopped by an error
+			- OR by the unseen drop of of data
+		- Could be the most costly error, given it can go unnoticed for a long time
 	- Update
+		- Inconsistencies resulting from data redundancy or partial updates
+		- Modifications may not be carried out on all the rows
 - **Functional Dependency**
 	- Full
+		- If A and B are attributes of a relation, then B is fully functionally dependent on A, if B is functionally dependent on A, but not a subset of A
+		- Ex. staffNo --> branchNo
 	- Partial
+		- If there is some attribute that can be removed from A, yet the depend
 	- Transitive
 - **Process of Normalization**
 	- UNF
