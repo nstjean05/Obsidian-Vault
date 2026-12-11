@@ -275,10 +275,15 @@
 - **Multiplicity**
 	- Cardinality
 		- The maximum number of possible relationship occurrences in a given relationship type
+		- Ex. Can one branch have multiple staff?
+			- `1..*` (next to staff) At least one, at most many
+			- `0..*` (next to staff) Each branch has zero or more
+			- `1..1` (next to branch) Each staff member works at one branch
 	- Participation
 		- Determines whether all, or only some, entity occurrences participate in a relationship
 - **Problems with ER Models**
 	- Fan Traps
+		- If two related entities aren't directly connected, and the indirect pathway that connects them includes two `1:*` relationships that fan out from a central entity
 	- Chasm Traps
 - Be able to draw Er diagrams with two notations
 - 
