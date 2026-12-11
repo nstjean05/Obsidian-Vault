@@ -247,14 +247,38 @@
 		- Number of respondents can be a low %
 # Chapter 12 - ER Modelling
 - **Entity**
-	- Strong or weak entity types
+	- A thing you store data about, in two types:
+	- *Strong*
+		- Existence is independent of other entity types
+	- *Weak*
+		- Existence depends on another entity type
+			- Ex. If a given entity is removed, will its dependent record lose its meaning?
 - **Relationship**
 	- Degree of a relationship --> Binary, ternary, quaternary
 	- Recursive Relationship
 		- Relationship where the same entity type participates more than once in diff roles
 - **Attributes**
 	- Attribute Domain
+		- Set of valid values allowed for an attribute or tuple
 	- Simple
+		- Attribute composed of a single component with an independent existence
 	- Composite
+		- Composed of multiple components, each with an independent existence
+		- (e.g., name --> fName + lName)
 	- Single-Valued
-	- Multi
+		- Holds a single value for each occurrence of an entity type
+	- Multi-Valued
+		- Holds multiple values for each occurrence of an entity type
+	- Derived
+		- Represents a value that is derivable from a value of a related attribute, or set of attributes
+			- Not always the same entity type
+- **Multiplicity**
+	- Cardinality
+		- The maximum number of possible relationship occurrences in a given relationship type
+	- Participation
+		- Determines whether all, or only some, entity occurrences participate in a relationship
+- **Problems with ER Models**
+	- Fan Traps
+	- Chasm Traps
+- Be able to draw Er diagrams with two notations
+- 
