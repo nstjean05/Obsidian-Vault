@@ -125,5 +125,45 @@
 - **Oracle Architecture**
 	- Logical Structure (Schema)
 		- Blueprint for how data is organized, related, and constrained
-	- Physical Structure (Datafiles)
-		- 
+	- Physical Structure (Data Files)
+		- Actual files on a storage disk or filesystem where a DBMS stores raw data, tables, indexes, metadata
+# Chapter 4 - The Relational Model
+- **Edgar F. Codd**
+	- Father of the relational DB
+- **Relation**
+	- A table with columns and rows
+	- Logical structure of the DB
+- **Attribute**
+	- A named column of a relation
+- **Tuple**
+	- A row of a relation
+- **Domain**
+	- The set of allowable values an attribute can have
+- **Degree**
+	- The number of *attributes* in a relation
+- **Cardinality**
+	- The number of *tuples* in a relation
+- **Relational Database**
+	- A collection of normalized relations, with distinct relation names
+- **Properties of Relations**
+	- Values of an attribute are all from the same domain
+		- The values of a column must be of the same type
+	- Each cell of a relation contains one value (atomicity)
+	- No duplicate Tuples (rows)
+- **Relational Keys**
+	- Super-key
+		- An *attribute* that uniquely identifies a *tuple*
+	- Candidate Key
+		- A *superkey* such that no proper
+	- Primary Key
+	- Alternate Key
+	- Foreign Key
+	- Null
+- **Integrity Constraints**
+	- Entity Integrity
+	- Referential Integrity
+- **Base Relation**
+- **View**
+	- Characteristics
+	- Purpose
+	- Updating
