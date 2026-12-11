@@ -215,4 +215,46 @@
 - **Renaming**
 - **Grouping Operation**
 # Chapter 10 - Database System Development Lifecycle
-- 
+- Structured approach to development of the DB component of an information system is required
+1. DB Planning
+2. System definition
+3. Requirements collection and analysis
+4. DB Design
+5. DBMS selection
+6. Application design
+7. Prototyping
+8. Implementation
+9. Data conversion and loading
+10. Testing
+11. Operational Maintenance
+# Chapter 11 - DB Analysis
+- **Fact-Finding Techniques**
+	- Examining documentation
+		- Understand the current system and needs
+	- Interviewing
+		- Collect and verify facts from individuals
+		- Ideas and opinions
+		- Time consuming
+	- Observing the organization in operation
+		- Allows validity of facts/data to be checked
+		- May miss unusual tasks, and people change actions when they know they are watched
+	- Research
+		- Can save time if a solution exists
+		- Requires access to information
+	- Questionnaires
+		- Convenient for people to respond
+		- Lots of data cheaply
+		- Number of respondents can be a low %
+# Chapter 12 - ER Modelling
+- **Entity**
+	- Strong or weak entity types
+- **Relationship**
+	- Degree of a relationship --> Binary, ternary, quaternary
+	- Recursive Relationship
+		- Relationship where the same entity type participates more than once in diff roles
+- **Attributes**
+	- Attribute Domain
+	- Simple
+	- Composite
+	- Single-Valued
+	- Multi
