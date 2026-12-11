@@ -209,3 +209,10 @@
 ![266](Pasted%20image%2020261210202504.png)
 - Division R ÷ S
 	- Defines a relation over the attributes C that consists of a set of tuples from R that match combination of every tuple in S
+![253](Pasted%20image%2020261210202711.png)
+- **Joint Operations**
+- **Aggregate Operation**
+- **Renaming**
+- **Grouping Operation**
+# Chapter 10 - Database System Development Lifecycle
+- 
