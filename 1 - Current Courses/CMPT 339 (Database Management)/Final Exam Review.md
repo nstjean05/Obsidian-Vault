@@ -47,6 +47,48 @@
 		- Allows user to state what data is needed, rather than how it is to be retrieved
 # Chapter 3 - Database Architectures & Web
 - **File-Server**
-	- Distributed processing across workstations on the 
+	- Distributed processing across workstations on the network
+	- Lots of network traffic
+	- Multiple DBMS copies (1 per machine)
 ![328](Pasted%20image%2020261210163047.png)
 - **Client-Server**
+	- DBMS is stored on the server
+	- Client manages the UI and applications
+	- Increased performance, consistency, etc.
+	- 3-Tier Evolution:
+		1. UI
+		2. Application Server
+		3. DBMS
+![328](Pasted%20image%2020261210163211.png)
+- **Middleware**
+	- Software that mediates with other software, connecting software compoents/applictions
+- **Web Services**
+	- Software for machine to machine interaction over a network
+	- Supports B2B integrations, sharing business logic, data, etc.
+- **SOA**
+	- Service Oriented Architecture
+- **Distributed DBMS**
+- **Distributed Processing**
+- **NoSQL**
+- **Data Warehouse**
+- **Data Lake**
+- **Lakehouse**
+- **Cloud Computing**
+	- SaaS
+		- Software
+	- PaaS
+		- Platform
+	- IaaS
+		- Infrastructure
+- **Cloud-Based DBs**
+	- DaaS
+	- DBaaS
+- **5 DBaaS Architectures**
+	1. Separate Servers
+	2. Shared server, separate DB server process
+	3. Shared DB server, separate DBs
+	4. Shared DB, separate schema
+	5. Shared DB, shared schema
+- **Oracle Architecture**
+	- Logical Structure (Schema)
+	- Physical Structure (Datafiles)
