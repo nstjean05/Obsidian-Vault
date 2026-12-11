@@ -381,3 +381,13 @@
 		- No non-primary-key attribute can be transitively dependent on the primary key
 ![339](Pasted%20image%2020261210225951.png)
 - **BCNF**
+	- For all non-trivial functional dependency A --> B, A must be a superkey. Equivalently, every determinant must be a candidate key.
+# Chapter 16 - Database Design
+- **3 Main Phases**
+	- Conceptual DB Design
+	- Logical DB Design
+	- Physical Db Design
+### Conceptual ER Model
+1.1 - Identify entity types
+1.2 - Identify relationship types
+1.3 - Identify and associate attributes with entity or relationship 
