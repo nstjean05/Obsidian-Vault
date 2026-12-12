@@ -4,18 +4,22 @@
 	- Feel and terminology
 	- Depth
 	- Use internet as example
-- Overview
-	- Internet
-	- Protocol
-	- Network Edge
-	- Core
-	- etc.
-	- How can a packet move through the network
+- **Internet**
+	- The basic hardware and software components that make up the internet
+	- A networking infrastructure that provides services to distributed applications
+- **Protocol**
+	- 
+- **Network Edge**
+- **Core**
+- How can a packet move through the network?
 - Nuts and bolts view of the internet
 - Hosts
-- end systems
-- network apps
-- Comms
+- **End Systems**
+	- Devices hooked up to the internet (a.k.a. Hosts)
+- Network Apps
+- Communications
+	- Communication Links
+	- Packet switches
 - Network of networks
 - Protocols
 	- TCP/IP/HTTP
