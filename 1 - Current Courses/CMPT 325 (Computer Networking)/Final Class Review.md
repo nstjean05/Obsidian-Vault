@@ -21,8 +21,9 @@
 	- Devices hooked up to the internet
 	- Also called **hosts**, as they run application programs
 	- Access the internet through **ISP**s
-- Hosts are divided into two categories
-	- **Clients** - Desktops, laptops, cel
+- Hosts are divided into two categories:
+	- **Clients** - Desktops, laptops, cell phones, etc.
+	- **Servers** - More powerful machines that store and distribute the internet
 - Network Apps
 - Communications
 	- Communication Links
