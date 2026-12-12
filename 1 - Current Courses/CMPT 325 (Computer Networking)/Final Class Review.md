@@ -8,21 +8,33 @@
 	- The basic hardware and software components that make up the internet
 	- A networking infrastructure that provides services to distributed applications
 - **Protocol**
-	- 
+	- The structured transmission of a message
+	- Defines the format and order of messages exchanged by two or more communicating entities, and actions to take on receiving a message
 - **Network Edge**
+	- End systems which sit at the edge of the internet, dipping into it rather than sustaining it
+		- Cellulars, PCs, Consoles, etc.
 - **Core**
 - How can a packet move through the network?
 - Nuts and bolts view of the internet
 - Hosts
 - **End Systems**
-	- Devices hooked up to the internet (a.k.a. Hosts)
+	- Devices hooked up to the internet
+	- Also called **hosts**, as they run application programs
+	- Access the internet through **ISP**s
+- Hosts are divided into two categories
+	- **Clients** - Desktops, laptops, cel
 - Network Apps
 - Communications
 	- Communication Links
 	- Packet switches
 - Network of networks
 - Protocols
-	- TCP/IP/HTTP
+	- **TCP** - Transmission Control Protocol
+		- Reliably delivers data in order
+	- **IP** - Internet Protocol
+		- Specifies the format of the packets that are sent and received
+	- **HTTP** - Hypertext Transfer Protocol
+		- A web protocol for transferring web pages, data, and media
 - Internet standards
 	- RFC
 	- IETF
