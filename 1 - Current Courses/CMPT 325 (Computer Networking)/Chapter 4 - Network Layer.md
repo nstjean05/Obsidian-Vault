@@ -29,5 +29,5 @@
 	- Datagram routing
 	- Two approaches
 		- Traditional - routing algorithms in routers
-		- Software defined networking (SDN) - in remote serves
+		- Software defined networking (SDN) - in remote servers
 - 
