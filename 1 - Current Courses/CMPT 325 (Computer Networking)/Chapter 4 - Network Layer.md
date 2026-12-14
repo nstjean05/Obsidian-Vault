@@ -206,4 +206,30 @@
 - *Implementation*
 	- NAT router must transparently...
 		- Replace source IP and port # of outgoing datagrams to NAT IP address and new port num
-		- Remember 
+		- Remember in NAT translation table every source IP/port and NAT IP/port translation pair
+		- Replace NAT IP/port in incoming destination fields of every datagram with corresponding source IP/port stored in NAT table
+- NAT was initially controversial
+	- Bandage solution to IPv4 running out of space
+	- But it has become widely deployed
+### IPv6
+- Initially invented for a much larger address space
+- Faster processing needed
+- Flows/connections have become important, rather than just sending a datagram
+![349](Pasted%20image%2020261214074222.png)
+- Flow Label - Identify datagrams in the same flow
+	- Relatively undefined
+- 128-bit IPv6 addresses
+	- Source/Destination
+- Priority field
+- Missing:
+	- No checksum (to speed up router processing)
+	- No fragmentation/assembly
+	- No options
+- Transition from 4 to 6 has had the goal of being smooth
+	- Slowly update IPv4 routers
+- **Tunnelling** is a solution to bridge the gap
+	- IPv6 datagram is carried as the payload in IPv4 datagram among IPv4 routers
+### Tunnelling and Encapsulation
+- Ethernet can connect two routers
+- IPv6 routers might be connected by a v4 network
+	- IPv6 just gets nested inside v4
