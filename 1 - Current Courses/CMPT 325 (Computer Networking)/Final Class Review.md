@@ -52,6 +52,9 @@
 	- **Store and forward**
 		- Packet switch must receive the entire packet before it can begin to transmit the first bit of the packet onto the outbound link
 		- Packets have a header with addressing info, getting passed along (forwarded) through routers
+		- 1500 byte packet is 12,000 bits
+			- 10 Mbps link
+			- 12,000/10,000,000 = 1.2 ms per link
 	- **Buffering**
 		- 
 	- Queuing and Loss
