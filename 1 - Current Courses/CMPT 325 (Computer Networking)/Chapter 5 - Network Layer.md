@@ -41,4 +41,21 @@
 	- After k iterations, know least cost path to k destinations
 - **Notation**
 	- c$_a$$_,$$_b$ direct link cost from node a to b, infinity if not neighbours
-	- D(a) current estimate of cost of least-cost-path from source to destination 
+	- D(a) current estimate of cost of least-cost-path from source to destination a
+	- p(a) predecessor node along path from destination to a
+	- N' set of nodes whose least-cost-path is definitely known
+```
+Pseudocode
+Initialization:
+	N' = {u}
+	for all nodes a
+		if a adjacent to u
+			then D(a) = c_ua
+		else D(a) = infinity
+Loop
+	find a not in N' such that D(a) is a minimum
+	add a to N'
+	update D(b) for all b adjacent to a and not in N':
+		D(b) = min(D(b), D(a) + C_ab)	
+Until all nodes in N'
+```
