@@ -44,13 +44,18 @@
 		- A web protocol for transferring web pages, data, and media
 - Internet standards
 	- RFC
+		- Request for Comments: Technical document outlining internet protocols, network behaviour, and best practices
 	- IETF
+		- Standards organization for computing and networking
 - Infrastructure
 - **Packet Switching**
-	- Store and forward
+	- **Store and forward**
 		- Packet switch must receive the entire packet before it can begin to transmit the first bit of the packet onto the outbound link
-	- Buffering
+		- Packets have a header with addressing info, getting passed along (forwarded) through routers
+	- **Buffering**
+		- 
 	- Queuing and Loss
+		- 
 - Network core functions
 	- Porting(?) and forwarding
 - Circuit switching FDM TDM
