@@ -117,4 +117,31 @@
 	- a.k.a. FIFO
 - **Priority Scheduling**
 	- Arriving traffic is classified, and queued by class
-	- T
+	- Ex. Two queues, one for high and one for low priority
+		- Send packet from highest priority queue with packets, in FIFO
+	- This can also happen where ISPs prioritize packets that pay for better service
+- **Round Robin**
+	- Packets assigned to classes
+	- Alternates service between classes
+	- Server cyclically scans queues
+- **Weighted Fair Queuing**
+	- Generalized Round Robin
+	- Schedules like round robin
+	- Each class can receive a different amount of service
+### Network Neutrality
+- How should ISPs share or allocate resources?
+- Social and economic principles
+	- Free speech
+	- Encouraging competition
+- Enforced legal rules and policies
+- Ex. U.S.
+	- 2015 FCC *Order on Protecting and Promoting an Open Internet*
+	- *No Blocking*: Can't block lawful content except for network management
+	- *No Throttling*: ISPs can't impair or degrade lawful traffic 
+	- *No Paid Prioritization*: Ex. one streaming provider can't pay for faster service than another
+- Much of this isn't strongly defined yet
+# 4.3 - Internet Protocols
+### IPv4
+### Addressing
+### NAT
+### 
