@@ -82,4 +82,39 @@
 - Switch fabric can be slower than the combined input ports, leading to queuing at input queues
 	- Queueing delay and losses due to input buffer overflow
 - Head of Line Blocking (HOL)
-	- 
+	- K-1 packets have to wait at input
+	- Queued datagram at front of queue prevents others from moving forward
+![](Pasted%20image%2020261214064822.png)
+### Output Port Queuing
+1. Switch Fabric
+2. Datagram Buffer/Queuing
+3. Link Layer protocol
+4. Line termination
+- **Buffering** is required when datagrams arrive from fabric faster than link transmission rate
+	- Requires a **drop policy** - which datagrams to drop if no free buffers?
+	- Again leads to data loss from congestion
+	- Fundamental issue of too many senders sending data too fast
+	- **Scheduling discipline** gives priority to certain packets
+### Buffer Management
+- Wouldn't it be better to invest in more buffering space to avoid loss?
+- RFC 3439 - Buffering should equal a typical RTT (~250ms) times link capacity
+- Too much buffering can increase delays
+	- Especially in home routers (gaming, video calls, etc.)
+- You need just the right amount of buffer
+- **Queue Abstraction**
+	1. Packet arrivals
+	2. Queue
+	3. Link (server)
+	4. Packet departure
+- Drop - which packet to add, drop when buffers are full
+	- Tail drop - drop arriving packet
+	- Priority - drop/remove on priority basis
+- Marking - Which packets to mark to signal congestion (ECN, RED)
+### Packet Scheduling
+- Deciding which packet to send next on link
+- **First Come First Serve**
+	- Transmitted in order of arrival to output
+	- a.k.a. FIFO
+- **Priority Scheduling**
+	- Arriving traffic is classified, and queued by class
+	- T
