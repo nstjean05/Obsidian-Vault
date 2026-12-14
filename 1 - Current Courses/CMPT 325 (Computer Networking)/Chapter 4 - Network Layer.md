@@ -193,3 +193,17 @@
 	- ack
 		- DHCP server says the client can use the IP for a given timeframe
 - **Networks** get its subnet of an IP address from an ISP's address space
+- **ISPs** get their block of addresses from ICANN, an international org that allocates IP addresses and manages DNS root zone
+### Network Address Translation
+- NAT: All devices in a local network share just one IPv4 address as far as the outside world is concerned
+- All datagrams leaving the local network have the same source NAT IP address, but different source port numbers
+- All devices in the local network have 32-bit addresses in a private IP address space
+- Advantage:
+	- Just one IP needed from ISP for all devices
+	- can change addresses of host in local network without notifying the outside world
+	- Can change ISP without changing addresses of devices in local network
+	- Devices inside the local net aren't directly addressable from outside world
+- *Implementation*
+	- NAT router must transparently...
+		- Replace source IP and port # of outgoing datagrams to NAT IP address and new port num
+		- Remember 
