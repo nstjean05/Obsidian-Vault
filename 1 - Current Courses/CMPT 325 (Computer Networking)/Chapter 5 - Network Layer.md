@@ -13,4 +13,32 @@
 - Routing Algo goal
 	- Determine a good route from sending hosts to receiving host, through a network of routers
 - **Path**
-	- Sequence of routers that packets traverse from given initial source host to destinat
+	- Sequence of routers that packets traverse from given initial source host to destination
+- **"good path"**
+	- Least cost, fastest, least congested
+	- Up to network operator
+### Graph Abstraction
+- Graphs consist of N nodes, connected by E edges (links)
+- c$_a$$_,$$_b$ is the cost of a direct link connecting a and b
+- Cost of a path is defined by a network operator
+- **Global Algorithm**
+	- Algo has complete, network-wide knowledge
+	- Dijkstra is a global link state algo
+- **Decentralized**
+	- Iterative process of computation, exchange of info with neighbours
+	- Routers initially know only link costs to detached neighbours
+	- Ex. Distance vector algorithms
+- **Static vs. Dynamic**
+	- Routes can change slowly or quickly over time
+### Dijkstra's Link-State Algorithm
+- Centralized network topology
+	- Link costs known to all nodes
+	- Accomplished via link state broadcast
+	- All nodes have same info
+- Computes least cost paths from one node to all others
+	- Gives a *forwarding table* for that node
+- **Iterative**
+	- After k iterations, know least cost path to k destinations
+- **Notation**
+	- c$_a$$_,$$_b$ direct link cost from node a to b, infinity if not neighbours
+	- D(a) current estimate of cost of least-cost-path from source to destination 
