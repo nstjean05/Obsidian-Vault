@@ -30,4 +30,11 @@
 	- Two approaches
 		- Traditional - routing algorithms in routers
 		- Software defined networking (SDN) - in remote servers
+- **Best-Effort Service**
+	- No guarantees on
+		- Successful delivery
+		- Timing or order of delivery
+		- Bandwidth available to end-end flow
+- Simplicity of best-effort has allowed the internet to be widely adopted
+# 4.2 - What's Inside a Router
 - 
