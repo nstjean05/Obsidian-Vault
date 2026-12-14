@@ -170,4 +170,26 @@
 ### Subnets
 - Detach each interface from its host or router, creating islands of isolated networks
 - Each isolated network is called a **subnet**
-- 
+- **Classless InterDomain Routing (CIDR)**
+	- Subnet portion of address of arbitrary length
+	- Address format: `a.b.c.d/x`
+		- x is the number of bits in subnet portion of address
+- How does a host get an IP address?
+	- Used to be hard coded by sysadmin in a config file
+	- Now we use DHCP
+		- Dynamic host configuration protocol
+			- Dynamically get address from a server
+	- When a host joins a network, it obtains its IP from the network server
+		- It can renew this lease on address when in use
+		- When it leaves the network, the server can reclaim it
+- 4 DHCP codes
+	- Discover
+		- Arriving client broadcasts, asking if there's a DHCP server out there
+	- Offer
+		- Server replies with an offer to use a given IP address
+	- Request
+		- Replies saying it would like to use a certain IP address
+		- This can be the first step, if the client isn't new
+	- ack
+		- DHCP server says the client can use the IP for a given timeframe
+- **Networks** get its subnet of an IP address from an ISP's address space
