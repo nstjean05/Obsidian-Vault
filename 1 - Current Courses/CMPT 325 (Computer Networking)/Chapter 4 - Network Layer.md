@@ -283,4 +283,3 @@
 	- Goal of connectivity, the tool is the Internet Protocol, and the intelligence is end to end rather than hidden in the network
 - **End to end argument**
 	- Functionality for congestion control and reliable data transfer is implemented at the edges
-- 
