@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 299.4203987121582
+    "width": 299.4203987121582,
+    "collapsed": true
   },
   "right": {
     "id": "1c1db9715e53cd8f",
@@ -173,6 +174,8 @@
   },
   "active": "8aa62206b6565c57",
   "lastOpenFiles": [
+    "Pasted image 20261214080221.png",
+    "Pasted image 20261214080219.png",
     "Pasted image 20261214074222.png",
     "Pasted image 20261214070937.png",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 3 - Transport Layer.md",
@@ -190,8 +193,6 @@
     "Pasted image 20261210233932.png",
     "Pasted image 20261210233505.png",
     "Pasted image 20261210225951.png",
-    "Pasted image 20261210225853.png",
-    "Pasted image 20261210225811.png",
     "1 - Current Courses/CMPT 339 (Database Management)/Midterm Final.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 2 - Application Layer.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 1 - Computer Network and the Internet.md",

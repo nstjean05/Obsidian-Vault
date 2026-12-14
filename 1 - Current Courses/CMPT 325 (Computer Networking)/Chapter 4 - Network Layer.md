@@ -233,3 +233,5 @@
 - Ethernet can connect two routers
 - IPv6 routers might be connected by a v4 network
 	- IPv6 just gets nested inside v4
+![345](Pasted%20image%2020261214080221.png)
+- IPv6 has rea
