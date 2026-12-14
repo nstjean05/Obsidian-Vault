@@ -16,9 +16,9 @@
 - **Core**
 	- Mesh of packet switches and links that interconnect end systems
 - How can a packet move through the network?
-	- 
+	- Exchange of messages is usually done through **store and forward transmission**
 - Nuts and bolts view of the internet
-- Hosts
+	- View of the internet as a collection of routers, servers, and links
 - **End Systems**
 	- Devices hooked up to the internet
 	- Also called **hosts**, as they run application programs
@@ -27,10 +27,14 @@
 	- **Clients** - Desktops, laptops, cell phones, etc.
 	- **Servers** - More powerful machines that store and distribute the internet
 - Network Apps
+	- Applications that use the internet to communicate
 - Communications
 	- Communication Links
+		- Pathway to carry data (wired, wireless, logical, etc.)
 	- Packet switches
+		- Splitting data into packets and sending them across network links
 - Network of networks
+	- Interconnected ISP networks that allow far-reaching communication
 - Protocols
 	- **TCP** - Transmission Control Protocol
 		- Reliably delivers data in order
@@ -44,6 +48,7 @@
 - Infrastructure
 - **Packet Switching**
 	- Store and forward
+		- Packet switch must receive the entire packet before it can begin to transmit the first bit of the packet onto the outbound link
 	- Buffering
 	- Queuing and Loss
 - Network core functions
