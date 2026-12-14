@@ -55,6 +55,11 @@
 		- 1500 byte packet is 12,000 bits
 			- 10 Mbps link
 			- 12,000/10,000,000 = 1.2 ms per link
+		- If the path has N links, then one packet takes N • L/R end to end
+			- With 3 links, 3(12,000/10,000,000) = 3.6 ms total
+		- Pipelining allows for efficiency in this process by sending P packets back to back
+			- Ex. 4 packets
+			- (N + P - 1) • L/R = (3 + 4 - 1) •
 	- **Buffering**
 		- 
 	- Queuing and Loss
