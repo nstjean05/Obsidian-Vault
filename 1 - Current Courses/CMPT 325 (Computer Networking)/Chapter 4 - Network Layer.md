@@ -256,4 +256,26 @@
 	- *match*: longest destination IP prefix
 	- *action*: forward out a link
 - **Switch**:
-	- *match*
+	- *match*: destination MAC address
+	- *action*: forward or flood
+- **Firewall**
+	- *match*: IP addresses and TCP/UDP port numbers
+	- *action*: permit or deny
+- **NAT**
+	- *match*: IP address and port
+	- *action*: rewrite address and port
+- These are all local actions, but there are also network-wide behaviours
+	- Can tell routers to direct packet along a specified path
+		- Out of a given port, to given port
+# 4.5 - Middleboxes and Internet Architecture
+- **Middlebox**: Any intermediary box performing functions apart from normal, standard functions of an IP router on the data path between a source host and a destination host (RFC 3234)
+	- Ex. NAT, Firewalls, IDS, Load Balancers, Caches, and application specific uses
+- Initially, middleboxes were proprietary
+- Move towards *whitebox* hardware
+	- Uses an open API
+	- Programmable local actions via match and action
+- **SDN**: Logically centralized control and config management in private/public cloud
+- **Network Functions Virtualization**: Programmable services over white box networking, computation, and storage
+- Note that IP is the only protocol that must be used in *every* internet-connected device
+	- Pinch point and unifier
+- 
