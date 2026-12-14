@@ -55,4 +55,31 @@
 - TCAMs - Ternary content addressable memories
 - Content addressable
 	- Present address to TCAM means you can receive the address in one clock cycle, regardless of table size
-- 
+### Switching Fabrics
+- Transfer packet from input link to output link
+- **Switching Rate**
+	- Maximum rate at which packets can be transferred from inputs to outputs 
+	- N inputs: switching rate N time line rate desirable
+- Non-blocking switch fabrics require more expensive hardware
+	- Economical switches have blocking which slows down transfer
+- 3 Major types of fabrics
+1. Memory
+	- First generation routers were pretty much like computers, using the CPU to directly control switching
+		- Packet copies to system memory
+		- Speed limited by memory bandwidth
+2. Bus
+	- Datagram from input port memory to output port memory via a shared bus
+		- Switching speed is limited by bus bandwidth
+		- Packet only has to cross the bus one, rather than twice
+3. Interconnection Network
+	- Most widely adopted, and were initially developed to connect processors in a multiprocessor
+	- Creates a matrix (crossbar) to create a multistage switch
+		- n•n switch from multiple stages of smaller switches
+	- Exploits parallelism, fragmenting datagram into fixed cell lengths on entry
+		- Switch cells through the fabric, reassemble the datagram on exit
+- Scaling interconnection network, using multiple switching planes in parallel
+### Input Port Queuing
+- Switch fabric can be slower than the combined input ports, leading to queuing at input queues
+	- Queueing delay and losses due to input buffer overflow
+- Head of Line Blocking (HOL)
+	- 
