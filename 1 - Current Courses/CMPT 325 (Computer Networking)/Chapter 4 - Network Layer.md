@@ -141,7 +141,33 @@
 	- *No Paid Prioritization*: Ex. one streaming provider can't pay for faster service than another
 - Much of this isn't strongly defined yet
 # 4.3 - Internet Protocols
-### IPv4
-### Addressing
-### NAT
-### 
+### IP Datagram Format
+![255](Pasted%20image%2020261214070937.png)
+- Version Number - IPv4
+- Header Link - How many bytes in header
+- Length - Total datagram length (bytes) (max of 64k bytes)
+- Type of service - Indicate congestion, differentiate between traffic classes (priority)
+- TTL - Remaining max hops (make sure datagrams don't loop forever)
+- Upper layer - TCP or UDP
+- 16-bit, flgs, frag. off - Fragmentation/Assembly
+- Header Checksum - Data integrity verification
+	- Checked at each router the data passes through
+- Source IP
+- Destination IP - Look up the appropriate data port
+- Options - timestamp, record route taken, etc.
+- Payload
+### IP Addressing
+- **IP Address**
+	- 32-bit identifier for each host
+- **Interface**
+	- Connection between host/router and physical link
+	- Routers typically have multiple interfaces
+	- Host usually has 1 or 2 (e.g. Ethernet, Wireless 802.11, etc.)
+- Dotted decimal IP notation rounds binary to a whole number to compress it
+- Interfaces are connected via link layer technologies
+	- Wired or wireless
+	- A protocol used to connect the interfaces
+### Subnets
+- Detach each interface from its host or router, creating islands of isolated networks
+- Each isolated network is called a **subnet**
+- 
