@@ -234,4 +234,26 @@
 - IPv6 routers might be connected by a v4 network
 	- IPv6 just gets nested inside v4
 ![345](Pasted%20image%2020261214080221.png)
-- IPv6 has rea
+- IPv6 has reached around 30% adoption in the U.S.
+# 4.4 - Generalized Forwarding
+- Each router contains a **forwarding table/flow table**
+	- **Match-Plus-Action**
+		- Match bits in arriving packet, take action
+	- Destination based forwarding - forward based on destination IP
+	- Generalized forwarding - many header fields can determine the action, like drop, copy, modify, log packet
+- **Flow**: defined by header field values
+- **Generalized Forwarding**: simple packet-handling rules
+	- Match: pattern values in packet header fields
+	- Actions: for matched packet (drop/forward/modify/send)
+	- Priority: disambiguate overlapping patterns
+	- Counters: number of bytes or packets
+### OpenFlow
+- Flow table entries
+![414](Pasted%20image%2020261214081021.png)
+- There is a lot more than simple destination based forwarding to be done with OpenFlow
+- **Firewall**: block (don't forward) all datagrams destined to TCP port X
+- **Router**:
+	- *match*: longest destination IP prefix
+	- *action*: forward out a link
+- **Switch**:
+	- *match*
