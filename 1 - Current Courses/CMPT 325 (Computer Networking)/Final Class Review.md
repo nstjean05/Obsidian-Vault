@@ -14,7 +14,9 @@
 	- End systems which sit at the edge of the internet, dipping into it rather than sustaining it
 		- Cellulars, PCs, Consoles, etc.
 - **Core**
+	- Mesh of packet switches and links that interconnect end systems
 - How can a packet move through the network?
+	- 
 - Nuts and bolts view of the internet
 - Hosts
 - **End Systems**
