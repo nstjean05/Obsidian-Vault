@@ -278,4 +278,9 @@
 - **Network Functions Virtualization**: Programmable services over white box networking, computation, and storage
 - Note that IP is the only protocol that must be used in *every* internet-connected device
 	- Pinch point and unifier
+### Architectural Principles
+- RFC 1958
+	- Goal of connectivity, the tool is the Internet Protocol, and the intelligence is end to end rather than hidden in the network
+- **End to end argument**
+	- Functionality for congestion control and reliable data transfer is implemented at the edges
 - 
