@@ -66,4 +66,10 @@ Until all nodes in N'
 - **Route Oscillations**
 	- When link costs depend on traffic volume, the route can oscillate between paths as their costs change
 ### Distance Vector Algorithms
-- 
+- Based on *Bellman-Ford* equation
+	- Let D$_x$ (y): cost of least-cost path from x to y
+	- Then, D$_x$ (y) = min$_v${c$_x$$_,$$_v$ + D$_v$(y)}
+	- D --> destination
+	- min taken over all neighbours v of x
+	- cost of link from x to v
+	- v's estimated least-cost-
