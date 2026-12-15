@@ -151,4 +151,8 @@
 	5. After aborting, enter binary backoff
 		1. After mth collision, chooses K at random from {0,1,...2^m-1}, and wait that many bit times then try step 2 again
 		2. More collisions: longer backoff
-- 
+### Taking Turns Protocols
+- **Channel Partitioning MAC protocols**
+	- Share channel efficiently and fairly at high load
+	- Inefficient at low load: delay in channel access, 1/N bandwidth allocated even if only 1 active node
+- **Random Access M**
