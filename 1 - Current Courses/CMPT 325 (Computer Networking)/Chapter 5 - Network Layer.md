@@ -126,4 +126,15 @@ Until all nodes in N'
 - **Administrative Autonomy**
 	- Each network admin may want to control routing in its own network
 	- Network of networks
-- 
+### Approach to Scalable Routing
+- Aggregate routers into regions known as *autonomous systems* or *domains*
+- **intra-AS**
+	- Intra-domain
+	- Routing among routers within the same AS (network)
+	- All routers in AS must run same intra-domain protocol
+	- Routers in different AS can run different intra-domain routing protocols
+	- **Gateway Router**
+		- At the edge of its own AS, has links to routers in other AS'es
+- **inter-AS**
+	- Routing among AS'es
+	- Gateways perform 
