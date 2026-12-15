@@ -142,4 +142,13 @@
 	- Collisions can still occur with carrier sensing
 	- Propagation delay means two nodes might not hear each other's just-started transmission
 - **Ethernet CSMA/CD Algorithm**
-1. 
+	1. Ethernet receives datagram from network layer, creates frame
+	2. If Ethernet senses channel:
+		1. If idle, start frame transmission
+		2. If busy, wait until idle, then transmit
+	3. If entire frame transmitted without colission - done
+	4. If another transmission detected while sending, then abort and send a jam signal
+	5. After aborting, enter binary backoff
+		1. After mth collision, chooses K at random from {0,1,...2^m-1}, and wait that many bit times then try step 2 again
+		2. More collisions: longer backoff
+- 
