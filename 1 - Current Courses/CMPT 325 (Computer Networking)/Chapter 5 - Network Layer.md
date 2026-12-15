@@ -138,4 +138,44 @@ Until all nodes in N'
 - **inter-AS**
 	- Routing among AS'es
 	- Gateways perform inter-domain routing and intra domain routing
+- **Interconnected ASes**
+	- Forwarding table configured by intra and inter-AS routing algorithms
+- There are some more common intra-AS routing protocols, like...
+	- **RIP: Routing Information Protocol**
+		- Classic DV: DVs exchanged every 30s
+		- No longer widely used
+	- **OSPF: Open Shortest Path First**
+		- Classic link-state routing
+		- IS-IS protocol
+		- ISO standard, not RFC
+		- Essentially the same as OSPF
+	- **EIGRP: Enhanced Interior Gateway Routing Procol**
+		- DV Based
+		- Formerly Cisco-proprietary for decades
+### OSPF
+- Open Shortest Path First Routing
+- Classic link state
+	- Each router floods OSPF link-state advertisements to all other routers in entire AS
+	- Multiple link costs metrics possible
+		- Bandwidth, delay
+	- Each router has full topology, uses Dijkstra's algorithm to compute forwarding table
+- Security - All OSPF messages are authenticated
+- **Hierarchical OSPF**
+	- Special mode
+	- Two-level hierarchy
+		- Local Area + Backbone
+	- Link-sttae advertisements flooded only in an area or backbone
+	- Each note has detailed area topology, only knowing the direction to reach other destinations
+	- **Area-Border Routers**
+		- Router on the border between areas
+		- Summarize distances to destinations in own area, advertise in backbone
+	- **Local** routers
+		- Flood LS in area only
+		- Compute routing within area
+		- Forward packets to outside via area border router
+	- **Boundary Router**
+		- Connects to other ASes
+	- **Backbone Router**
+		- Runs OSPF limited to backbone
+# 5.4 - Border Gateway Protocol
 - 
