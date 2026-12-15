@@ -222,4 +222,37 @@
 	- Network efficiency
 	- Traffic isolation and security
 	- Users can be on the same logical network while physically connected to different switches or locations
-- Member
+- Membership can be based on MAC address instead of switch ports
+- Dynamic membership allows ports to be reassigned
+- Communication between VLANs requires routing
+- **Trunk Ports** carry traffic belonging to multiple VLANs between switches
+	- Eth frames need VLAN identification when crossing trunk links
+# 6.6 - Data Center Networking
+- Contain 10s or 100s of thousands of closely connected hosts
+	- Ecommerce
+	- Content delivery
+	- Search engines/data mining
+- Challenges
+	- Massive number of clients
+	- Reliability
+	- Balanced workloads
+	- Avoiding processing, networking, and data bottlenecks
+### Data Center Structure
+- Server Racks
+- **Top-of-Rack switches**
+	- One switch per rack
+	- Connect servers using 40-100 gbps Eth
+- **Tier-2 Switches**
+	- Connect ~16 TOR switches
+- **Tier 1 Switches**
+	- Connect ~16 Tier-2 switches
+- **Border routers**
+	- Connect datacenter to external networks
+- Load balancers are used to distribute incoming client requests
+	1. Receives external client requests
+	2. Directs workloads to appropriate servers inside the datacentre
+	3. Returns results to external clients
+- Link Layer
+	- RoCE - Remove Direct Memory Access over Converged Ethernet
+- Transport Layer
+	- E
