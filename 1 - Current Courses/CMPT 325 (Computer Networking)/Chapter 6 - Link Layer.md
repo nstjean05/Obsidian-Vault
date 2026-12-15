@@ -70,4 +70,41 @@
 ### Multiple Access Links
 - Two Types of 'links'
 - **Point to Point**
-	- Link between Ethernet swithc
+	- Link between Ethernet switch and host
+	- PPP for dial-up access
+- **Broadcast**
+	- Old-school Ethernet
+	- Upstream HFC in cable-based access network
+	- 802.11 wireless LAN, 4G/5G satellite
+### Multiple Access Protocols
+- Single shared broadcast channel
+- Two or more simultaneous transmissions by nodes leads to interference
+	- **Collision** if node receives two or more signals at once
+- **Multiple Access Protocol**
+	- Distributed algorithm determining how nodes share a channel
+	- Communication about channel sharing must use the channel itself
+- Given: Multiple access channel (MAC) of rate R bps
+- Desired:
+	1. When one node wants to transmit, it can send at rate R
+	2. When M nodes want to transmit, each can send at average rate R/M
+	3. Fully decentralized
+		- No special node to coordinate transmissions
+		- No Synchronization of clocks, slots
+- Three broad classes of MAC Protocols:
+	- **Taking Turns**
+		- Polling
+		- Nodes take turns, but nodes with more to send can take longer turns
+	- **Random Access**
+		- Channel isn't divided, allows collisions
+		- "Recover" from collisions
+	- **Channel Partitioning**
+		- Divide channel into smaller pieces
+		- Allocate piece to node for exclusive use
+### Channel Partitioning MAC Protocols
+- **TDMA: Time division multiple access**
+	- Access to channel in rounds
+	- Each station gets fixed length slot each round
+	- Unused slots go idle
+- **FDMA: Frequency division multiple access**
+	- Channel spectrum divided into frequency bands
+	- Each station assigned fixed
