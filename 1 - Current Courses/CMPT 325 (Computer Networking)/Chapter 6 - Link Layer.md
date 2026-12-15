@@ -17,4 +17,23 @@
 - Each link protocol provides different services
 	- Ex. reliable data transfer
 - **Framing**
-	- Encapsulate datagram into a frame, ad
+	- Encapsulate datagram into a frame, adding header and trailer
+	- Channel access if shared medium
+	- MAC addresses in frame headers identify source & destination
+		- Only used in the context of a specific link/piece of hardware
+- Reliable delivery between adjacent nodes
+	- Wireless links have high error rates
+- **Flow Control**
+	- Pacing between adjacent sending and receiving nodes
+- **Error Detection**
+	- Errors caused by signal attenuation, noise
+	- Receiver detects errors, signals retransmission, or drops frame
+- **Error Correction**
+	- Receiver identifies and corrects bit errors without retransmission
+- **Half and Full-Duplex**
+	- Half - Nodes at both ends of a link can transmit, but not simultaneously
+- Host link layer implementation is done in each and every host
+	- link layer implemented on chip or in network interface card (NIC)
+	- Attaches into host systems BUSes
+# 6.2 - Error Detection and Correction
+- 
