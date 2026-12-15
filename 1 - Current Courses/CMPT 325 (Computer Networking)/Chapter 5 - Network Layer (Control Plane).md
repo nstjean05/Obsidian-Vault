@@ -231,4 +231,14 @@ Until all nodes in N'
 	- Network layer is 'above' IP
 		- ICMP messages carried in IP data grams, protocol number 1
 - **ICMP Message**
-	- type, code plus header, and first 
+	- type, code plus header, and first 8 bytes of IP datagram causing error
+- **Traceroute**
+	- Source sends sets of UDP segments to the destination
+	- Datagram in *n*th set arrives to nth router
+		- Router discards datagram and sends source ICMP message
+		- IP address of router where TTL expired is source IP of datagram containing this ICMP message
+	- When ICMP message arrives at source, records RTTs
+- Stopping criteria:
+	- UDP segment eventually arrives at destination host
+	- Destination returns ICMP "port unreachable" message
+	- Source stops
