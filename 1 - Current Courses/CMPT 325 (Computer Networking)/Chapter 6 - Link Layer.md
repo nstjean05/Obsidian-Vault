@@ -274,4 +274,50 @@
 ### ARP - Finding Router MAC
 - Before sending packets to router, the laptop needs its MAC
 - ARP resolves the router IP into its MAC
-1. Laptop 
+1. Laptop broadcasts ARP request
+2. Router receives request
+3. Router sends an ARP reply containing MAC address
+4. Laptop stores the mapping in its ARP table
+### DNS - Finding Web Server IP
+- Laptop knows the website domain name, but needs its IP
+- DNS translates domain into IP
+1. Laptop creates DNS query
+2. DNS query encapsulated in UDP, IP, and Eth
+3. Ethernet frame sent to first-hop router using the router MAC address
+4. Router forwards the IP datagram through the network
+5. DNS server receives query and responds with the IP
+	- Ex. www.google.com
+### Establishing TCP Connection
+- Before sending the HTTP request, laptop establishes a TCP connection to the web server
+- 3-way handshake:
+	- Client sends SYN
+	- Server responds SYN-ACK
+	- Client sends ACK
+- Connection established
+### HTTP Request and Response
+1. Browser sends an HTTP request through the TCP socket
+2. TCP encapsulates the HTTP request into a TCP segment
+3. IP encapsulates the TCP segment into an IP datagram
+4. Link layer encapsulates the datagram into Eth frames
+5. Routers forward the datagram toward the web server
+6. Web server processes the HTTP request
+7. Server sends an HTTP response containing the webpage
+8. Response travels back through network
+9. Browser receives the webpage and displays it
+### Protocol Encapsulation Summary
+| Layer       | Protocol | Responsibility                                          |
+| ----------- | -------- | ------------------------------------------------------- |
+| Application | HTTP     | Requests and delivers webpage content.                  |
+| Application | DNS      | Resolves domain names into IP addresses.                |
+| Transport   | TCP      | Establishes reliable communication.                     |
+| Transport   | UDP      | Carries DHCP and DNS messages in this example.          |
+| Network     | IP       | Routes datagrams between networks.                      |
+| Link        | Ethernet | Transfers frames between directly connected interfaces. |
+### Overall Sequence For a Webpage
+1. **DHCP:** Obtain IP address, default gateway, and DNS server.
+2. **ARP:** Discover the router's MAC address.
+3. **DNS:** Resolve the website's domain name into an IP address.
+4. **TCP:** Establish a connection using the three-way handshake.
+5. **HTTP:** Send the webpage request.
+6. **HTTP Response:** Receive webpage content and display it.
+
