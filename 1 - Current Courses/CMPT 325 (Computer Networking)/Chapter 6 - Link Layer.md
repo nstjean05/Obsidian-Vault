@@ -155,4 +155,47 @@
 - **Channel Partitioning MAC protocols**
 	- Share channel efficiently and fairly at high load
 	- Inefficient at low load: delay in channel access, 1/N bandwidth allocated even if only 1 active node
-- **Random Access M**
+- **Random Access MAC protocols**
+	- Efficient at low load - single node can fully utilize channel
+	- High load - collision overhead
+- **Taking Turns Protocols**
+	- Channel allocated explicitly to avoid collisions
+	- Nodes won't hold channel for long if nothing to send
+	- Two approaches: Polling/Token Passing
+- **Polling**
+	- Centralized controller using polling messages to invite client nodes to transmit in turn
+	- Protocol needed for client devices to join/leave network
+	- Concerns of
+		- Polling overhead
+		- Access latency (waiting for turn)
+		- Single point of failure
+	- Ex. Bluetooth
+- **Token Passing**
+	- Control *token* message explicitly from one node to the next, sequentially
+		- Transmit while holding the token
+	- Concerns of
+		- join/leave protocol
+		- Control overhead
+		- Access latency
+		- Single point of failure (token)
+- **DOCSIS**
+	- Data over cable service interface specification
+	- Multiple downstream FDM channels
+		- Single CMTS transmits down
+	- Multiple upstream FDM channels
+		- Multiple homes transmit up
+		- Divided into TDM slots
+		- Some upstream slots assigned to nodes in downstream MAP frame
+		- Other upstream slots accessed via random access with binary backoff
+# 6.4 - Switched LANs
+- 32-bit IP
+	- Network layer address
+- **MAC Addresses**
+	- local address
+	- Get a frame from one interface to another physically-connected interface
+	- 48-bit
+- Each interface on LAN
+	- has a unique MAC address
+	- Has a unique IP address
+- MAC address allocation admin by IEEE
+	- Manufacturers buy a 
