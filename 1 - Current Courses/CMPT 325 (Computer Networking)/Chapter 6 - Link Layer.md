@@ -58,3 +58,16 @@
 	- Check if computer checksum equals checksum field value
 		- ≠ error detected
 		- = no error detected, but maybe errors nonetheless
+### Cyclic Redundancy
+- More powerful error-detection coding
+- D: Data bits (given, think of as a binary number)
+- G: Bit pattern (generator) of r+1 bits (given, CRC standard)
+- *Sender*: Compute r CRC bits, R, such that <D,R> is exactly divisible by G
+	- Receiver knows G, divides <G,R> by G. If non-zero remained, error detected
+	- Can detect all burst errors less than r+1 bits
+	- Widely used in practice (Ethernet, WiFi)
+# 6.3 - Link Layer Protocols
+### Multiple Access Links
+- Two Types of 'links'
+- **Point to Point**
+	- Link between Ethernet swithc
