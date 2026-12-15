@@ -201,4 +201,11 @@
 	- Manufacturers buy a part of MAC address space
 - **Time to Live**
 	- Time after which address mapping will be forgotten (~20mins)
+### ARP
+- Determines the MAC Address associated with a known IP address on a LAN
+- Host and router maintain an ARP table containing
+	- IP address
+	- Mac Address
+	- TTL
+### Subnet Routing
 - 
