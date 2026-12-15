@@ -107,4 +107,38 @@
 	- Unused slots go idle
 - **FDMA: Frequency division multiple access**
 	- Channel spectrum divided into frequency bands
-	- Each station assigned fixed
+	- Each station assigned fixed frequency band
+	- Unused transmission time in frequency bands go idle
+- **Random Access Protocols**
+	- When to send
+	- How to detect collisions
+	- How to recover from collisions
+- **Slotted ALOHA**
+	- Allows collision to happen, and then recover via retransmission
+	- Use randomization in choosing when to retransmit
+	- Settings:
+		- All frames same size
+		- Time divided into equal size slots
+		- Nodes are synchronized
+		- Nodes begin transmission at slot start times
+		- If 2 or more nodes transmit in slot, collision is detected by senders
+	- Operation:
+		- When node has new frame to send, transmit in next slot
+			- No collision = success
+			- Collision = Node retransmits frame in each subsequent slot with probability p until success
+	- Randomization is used so that transmission at the same time is unlikely
+	- *Efficiency*: Long-run fraction of successful slots
+		- Suppose N nodes with many frames to send, each transmits in slot with probability P
+		- Maximum efficiency for slotted ALOHA is 0.37
+- **CSMA: Carrier Sense Multiple Access**
+	- Listen before transmitting
+	- If channel sensed idle: tranmit entire frame
+	- If channel sensed busy: defer transmission to a random frame
+- **CSMA/CD: CSMA w/ Collision Detection**
+	- Collisions detected within a short time
+	- Colliding transmissions aborted, reducing channel wastage
+	- Collision detection easy in wired, challenging with wireless
+- **CSMA Collisions**
+	- Collisions can still occur with carrier sensing
+	- Propagation delay means two nodes might not hear each other's just-started transmission
+	- 
