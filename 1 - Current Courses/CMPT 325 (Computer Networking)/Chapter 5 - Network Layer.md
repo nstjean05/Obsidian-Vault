@@ -204,4 +204,8 @@ Until all nodes in N'
 - **Policy-Based Routing**
 	- Router receives route advertisement to destination X uses *policy* to accept/reject a path
 	- Router uses policy to decide whether to advertise a path to a neighbouring AS
+- ISP only wants to route traffic to/from its customer networks
+	- Realistically doesn't want to carry transit traffic between other ISPs
+	- An ISP can do this by not advertising its paths to certain networks
+- A customer network X can also not tell providers A/B that it has a path between them, instead telling each provider just the path X -> A and X ->B but not A -> X -> B
 - 
