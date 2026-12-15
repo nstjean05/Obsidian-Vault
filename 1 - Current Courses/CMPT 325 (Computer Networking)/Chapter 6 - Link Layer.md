@@ -208,4 +208,18 @@
 	- Mac Address
 	- TTL
 ### Subnet Routing
-- 
+- When talking to a device on another subnet, the sender uses the MAC address of its first-hop router, not the destination
+1. Sender creates an IP diagram from source to destination
+2. Sender encapsulates the datagram in an Eth frame addressed to router MAC
+3. Router receives frame and removes Eth header
+4. Router checks destination IP and determines the outgoing interface
+5. Router creates a new Eth frame addressed to the next-hop device MAC
+6. Destination receives the frame and extracts the IP datagram
+- IP source and destination addresses usually remain unchanged, while MAC changes at each link
+### VLANs
+- Dividing one physical LAN into multiple logically separate LANs
+	- Reduce broadcast traffic
+	- Network efficiency
+	- Traffic isolation and security
+	- Users can be on the same logical network while physically connected to different switches or locations
+- Member
