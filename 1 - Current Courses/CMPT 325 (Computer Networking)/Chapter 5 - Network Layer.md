@@ -72,4 +72,23 @@ Until all nodes in N'
 	- D --> destination
 	- min taken over all neighbours v of x
 	- cost of link from x to v
-	- v's estimated least-cost-
+	- v's estimated least-cost-path to y
+![404](Pasted%20image%2020261214173831.png)
+- Key Ideas:
+	- from time to time, each node sends its own distance vector estimate to neighbours
+	- When x receives a new DV estimate from any neighbour, it updates its own DV using B-F equation
+- Each node:
+	1. *Wait* for... a distance vector or local link cost change
+	2. *Recompute* my DV estimates using DV received from neighbour
+	3. *Send my new DV* to my neighbours, ***if*** my DV to a destination has changes
+- Distance-Vector
+	- Iterative, asynchronous
+	- Each local iteration is caused by....
+		- Local link cost change
+		- DV update message from neighbour
+	- Distributed, self-stopping
+		- Each node notifies neighbours only when its DV changes
+- In the example...
+	- Each tick, all nodes go from one of the 3 stages to the next
+	- This repeatedly occurs, and updates refract throughout the network
+- Information propagation takes time - like light that has already left the star, each router might see a router 4 hops away at a state that was true 12 ticks ago
