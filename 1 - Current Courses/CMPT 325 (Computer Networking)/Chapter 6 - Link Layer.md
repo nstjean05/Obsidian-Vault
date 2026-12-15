@@ -274,4 +274,4 @@
 ### ARP - Finding Router MAC
 - Before sending packets to router, the laptop needs its MAC
 - ARP resolves the router IP into its MAC
-- 
+1. Laptop 
