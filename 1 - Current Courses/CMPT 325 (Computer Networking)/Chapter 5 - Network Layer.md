@@ -137,4 +137,5 @@ Until all nodes in N'
 		- At the edge of its own AS, has links to routers in other AS'es
 - **inter-AS**
 	- Routing among AS'es
-	- Gateways perform 
+	- Gateways perform inter-domain routing and intra domain routing
+- 
