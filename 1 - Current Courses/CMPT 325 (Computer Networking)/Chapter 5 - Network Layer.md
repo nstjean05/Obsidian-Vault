@@ -178,4 +178,30 @@ Until all nodes in N'
 	- **Backbone Router**
 		- Runs OSPF limited to backbone
 # 5.4 - Border Gateway Protocol
+- **BGP - Border Gateway Protocol**
+	- *The* de facto inter-domain routing protocol
+		- Glue holding internet together
+	- Allows subnet to advertise its existence, and the destinations it can reach, to the rest of the internet
+- BGP provides each as a means to:
+	- Obtain destination network reachability info from neighbouring ASes (eBGP)
+	- Determine routes to other networks based on reachability information and policy
+	- Propagate reachability information to all AS-internal routers (iBGP)
+	- Advertise destination reachability info
+- eBGP runs between two routers in different ASes
+- iBGP runs between two routers in the same AS
+- **BGP Session**
+	- Two BGP routers exchange BGP messages over semi-permanent TCP connection
+	- Advertising paths to different destination network prefixes
+	- BGP is a 'path vector' protocol
+- **BGP Protocol Messages**
+	- OPEN - open TCP connection to remote BGP peer and authenticates sending
+	- UPDATE - Advertise new path/withdraw old
+	- KEEPALIVE - keeps connection alive in absence of UPDATEs
+		- ACKs OPEN request
+	- NOTIFICATION - Reports errors in other messages/close connection
+### Path Advertisements
+- BGP advertised path consists of a prefix (destination) and attributes (ex. path of how it got there, or to go next)
+- **Policy-Based Routing**
+	- Router receives route advertisement to destination X uses *policy* to accept/reject a path
+	- Router uses policy to decide whether to advertise a path to a neighbouring AS
 - 
