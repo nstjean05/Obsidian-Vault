@@ -59,4 +59,11 @@ Loop
 		D(b) = min(D(b), D(a) + C_ab)	
 Until all nodes in N'
 ```
+- Just continue to explore the next node with the least cost until all nodes have been explored
+- Dijkstra's will result in a least-cost-path tree, and can be translated into a forwarding table that tells routers where to pass the packet
+- Each router must broadcast its link state information to n other routers
+- Most efficient possible is O(nlog(n))
+- **Route Oscillations**
+	- When link costs depend on traffic volume, the route can oscillate between paths as their costs change
+### Distance Vector Algorithms
 - 
