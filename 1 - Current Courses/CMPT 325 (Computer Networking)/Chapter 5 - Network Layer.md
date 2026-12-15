@@ -92,3 +92,38 @@ Until all nodes in N'
 	- Each tick, all nodes go from one of the 3 stages to the next
 	- This repeatedly occurs, and updates refract throughout the network
 - Information propagation takes time - like light that has already left the star, each router might see a router 4 hops away at a state that was true 12 ticks ago
+- **Link Cost Changes**
+	- Node detects local link cost change
+	- Updates routing info, recalculates local DV
+	- If DV changes, notify neighbours
+- **Count to Infinity Problem**
+	- Bad news travels slow
+	- A link or router goes down, and neighbours keep passing stale, loop-forming updates back and forth
+	- Hop counts and costs go higher and higher toward infinity
+### LS vs. DV Algorithms
+- **Message Complexity**
+	- LS: n routers, O(n$^2$) messages sent
+	- DV: Exchange between neighbours, convergence time varies
+- **Speed of Convergence**
+	- LS: O(n$^2$) algorithm, O(n$^2$) messages
+		- May have oscillations
+	- DVL convergence time varies
+		- May have routing loops
+		- Count to infinity problem
+- **Robustness**
+	- LS:
+		- Router can advertise incorrect link cost
+		- Each router computes only its own table
+	- DV:
+		- DV router can advertise incorrect path cost (Black-holing)
+		- Each router's DV is used by others
+			- Error propagation through network
+# 5.3 - Open Shortest Path First
+- **Scale**
+	- Billions of destinations
+	- Can't store them all in routing tables
+	- Routing tables exchange would swamp links
+- **Administrative Autonomy**
+	- Each network admin may want to control routing in its own network
+	- Network of networks
+- 
