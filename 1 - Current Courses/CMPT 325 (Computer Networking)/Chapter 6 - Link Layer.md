@@ -255,4 +255,23 @@
 - Link Layer
 	- RoCE - Remove Direct Memory Access over Converged Ethernet
 - Transport Layer
-	- E
+	- ECN - Explicit Congestion Notification - supports congestion control
+# 6.7 - Web Requests
+### Connecting to Internet - DHCP
+- When a laptop joins a network, it needs:
+	- Its own IP
+	- IP of first hop router
+	- IP of a DNS server
+- **DHCP**
+	1. Laptop acts as DHCP client
+	2. Sends DHCP request using UDP
+	3. UDP segment in encapsulated in an IP datagram
+	4. IP datagram is encapsulated in an Eth frame
+	5. Eth frame is broadcast using destination MAC
+	6. Router's DHCP server receives and processes the request
+	7. DHCP server sends a DHCP ACK containing the assigned IP, default gateway, and DNS server info
+- Laptop now has the network config to communicate
+### ARP - Finding Router MAC
+- Before sending packets to router, the laptop needs its MAC
+- ARP resolves the router IP into its MAC
+- 
