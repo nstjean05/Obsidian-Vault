@@ -208,4 +208,27 @@ Until all nodes in N'
 	- Realistically doesn't want to carry transit traffic between other ISPs
 	- An ISP can do this by not advertising its paths to certain networks
 - A customer network X can also not tell providers A/B that it has a path between them, instead telling each provider just the path X -> A and X ->B but not A -> X -> B
-- 
+### Hot Potato Routing
+- Choosing the local gateway that has the least intra domain cost
+- No worries about inter domain costs
+- **Policy**
+	- inter-AS
+		- Admin wants control over how its traffic is routed, who routes through its network
+	- intra-AS
+		- single admin, so policy is less of an issue
+- **Scale**
+	- Reduced forwarding table size, routing update traffic
+	- Hierarchical Routing - Limiting the scope of full topological information
+	- BGP routing to CIDR destination networks (summarized routes)
+- **Performance**
+	- intra - performance
+	- inter - policy
+# 5.6 - Internet Control Message Protocol
+- ICMP
+	- Used by hosts and routers to communicate network-level information
+		- Error reporting: unreachable host, network, port, protocol
+		- Echo request/reply (used by ping)
+	- Network layer is 'above' IP
+		- ICMP messages carried in IP data grams, protocol number 1
+- **ICMP Message**
+	- type, code plus header, and first 
