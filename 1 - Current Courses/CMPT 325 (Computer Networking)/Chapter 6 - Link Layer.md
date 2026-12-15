@@ -36,4 +36,25 @@
 	- link layer implemented on chip or in network interface card (NIC)
 	- Attaches into host systems BUSes
 # 6.2 - Error Detection and Correction
-- 
+- **EDC**: Error detection and correction bits
+- D: Data protected by error checking, may include header files
+![340](Pasted%20image%2020261214215214.png)
+### Parity Checking
+- **Single Bit Parity**: Detect single bit errors
+	- Even parity: set parity bit so there is an even number of 1s
+- At receiver, compute parity of d+1 received bits, if not even, then error detected
+	- Can detect odd number of bit flips
+- **Two-D Parity**: Detect two-bit errors
+	- Can detect *and* correct single bit errors without retransmission
+![373](Pasted%20image%2020261214215643.png)
+### Internet Checksum
+- Detect errors in transmitted segment
+- **Sender**
+	- Treat contents of UDP segment as sequence of 16-bit integers
+	- **Checksum**: Addition (1's complement sum) of segment content
+	- Checksum value put into the UDP checksum field
+- **Receiver**
+	- Compute checksum of received segment
+	- Check if computer checksum equals checksum field value
+		- ≠ error detected
+		- = no error detected, but maybe errors nonetheless
