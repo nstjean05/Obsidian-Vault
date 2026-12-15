@@ -141,4 +141,5 @@
 - **CSMA Collisions**
 	- Collisions can still occur with carrier sensing
 	- Propagation delay means two nodes might not hear each other's just-started transmission
-	- 
+- **Ethernet CSMA/CD Algorithm**
+1. 
