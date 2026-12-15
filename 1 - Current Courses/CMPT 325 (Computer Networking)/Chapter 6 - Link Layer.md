@@ -198,4 +198,7 @@
 	- has a unique MAC address
 	- Has a unique IP address
 - MAC address allocation admin by IEEE
-	- Manufacturers buy a 
+	- Manufacturers buy a part of MAC address space
+- **Time to Live**
+	- Time after which address mapping will be forgotten (~20mins)
+- 
