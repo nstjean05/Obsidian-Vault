@@ -13,4 +13,5 @@ There are several influences that shape the way that we, as individuals, view th
 1. IR Theory (Pick one - Realism, liberalism, constructivism, marxism, other critical theories)
 2. International Ethics (Pick one - Cosmopolitanism (thick/thin) , communitarianism, Statism/Realism)
 
+
 4•6 index card

@@ -11,10 +11,14 @@
             "id": "299024b6f1cecf2a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1 - Current Courses/POLS 312 (Globalization and Global Governance)/Final Exam.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Final Exam"
             }
           }
         ]
@@ -72,8 +76,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -168,13 +171,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0492444b7e950a68",
+  "active": "299024b6f1cecf2a",
   "lastOpenFiles": [
+    "1 - Current Courses/CMPT 325 (Computer Networking)/Final Class Review.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 5 - Network Layer (Control Plane).md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 4 - Network Layer (Data Plane).md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 3 - Transport Layer.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 6 - Link Layer.md",
-    "1 - Current Courses/CMPT 325 (Computer Networking)/Final Class Review.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 2 - Application Layer.md",
     "1 - Current Courses/CMPT 325 (Computer Networking)/Chapter 1 - Computer Network and the Internet.md",
     "1 - Current Courses/NATS 483/4th Civ Ch 1.md",
