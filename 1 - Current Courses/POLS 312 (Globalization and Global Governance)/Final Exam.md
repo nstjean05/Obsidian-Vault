@@ -19,6 +19,13 @@ A theme of this class has been that the global order is experiencing a time of t
 	- Will the U.S. be able to retain hegemony, or will China equal it?
 		- Note that China's population is struggling
 	- Will additional blocs form? U.S., China, EU, Brazil, Indonesia, Russia
+- I think in the long run, we will reach a bipolar world
+	- U.S. and China
+	- Unlike before, this won't be because other states don't have a choice
+		- U.S. and Russia were militarily and economically dominant
+	- Now, it will because accepting the US and China as leaders will give security and stability
+	- Global nations don't really want to see another major conflict
+	- There will be more regional agreements, but the top leaders won't be heavily challenged
 
 
 A significant question of global politics is how to maintain a sense of order through effective global governance. Choose ***one*** of the following and explain, using examples from the readings and current events, how it assists in creating or shaping a sense of order in global governance and what its limitations are.
@@ -33,9 +40,17 @@ A significant question of global politics is how to maintain a sense of order th
 	- However, this also gives them a degree of separation, allowing plausible deniability of the states' sway
 - NGOs are able to grow to massive scale, yet remain nimble compared to state operations
 	- NGOs are run by a small group of people, relative to a state
-	- They are able to adapt and change their policy and where they work according to current events, when a state 
-
-
+	- They are able to adapt and change their policy and where they work according to current events, when a state would need to pass new legislation
+- NGOs are able to go places where states can't
+	- Many would associate MSF (Doctors without borders) as an international body with considerable influence in international relations
+	- Yet, they are almost entirely privately funded, which allows them to go into global conflict zones, where a state would be controversial
+- There are some limitations to NGOs
+	- They are a much more temporary entity than the state
+		- While this does mean they can spin up quickly, it also means that with a slight change in global policy or focus they can be put out
+	- Many NGOs are reliant on state grants, limiting what they can do without state support
+		- NGOs might want to help people who a state is suppressing, but can't
+	- Since they aren't sovereign, they have little ability to actually make a state change their actions
+		- international organizations like the UN, who states agree to listen to, have trouble governing states. How much less influence must an NGO have?
 
 
 
