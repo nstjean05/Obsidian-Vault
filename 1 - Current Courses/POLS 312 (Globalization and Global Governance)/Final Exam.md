@@ -46,7 +46,23 @@ There are several influences that shape the way that we, as individuals, view th
 	- HICs have only got their wealth because of preying on LICs
 		- Ex. Congo cobalt mining
 	- The problem of irregular migration can be solved by giving people a fair shot in their own country, with the excess wealth of the global 1%
-- This global equality will solve numerous knock-on issues (Ex. world hunger), raise the ability for LICs and MICs to industrialize, which will bring furt
+- This global equality will solve numerous knock-on issues (Ex. world hunger), raise the ability for LICs and MICs to industrialize, which will bring further societal equality
+
+- For international ethics, I will look at the issue of irregular migration from a lens of statism.
+- As the fundamental unit of global politics, the state is the most important perspective from which to analyze global migration.
+	- The modern idea of migration is inherent to a state-filled world, where individuals migrate by crossing legal state boundaries.
+- Most of the modern problems of irregular migration arise from states not being able to sufficiently secure their borders, being strong-armed by other states, and other violations of state sovereignty.
+- Border security is a huge challenge.
+	- Some countries have natural borders like rivers, oceans, or mountains which can help states maintain autonomy, and make them harder to migrate to
+	- Even still, irregular migration can occur with sufficient will to enter a state
+- Large states like Australia can dominate the conversation
+	- The safe-third-state program shows this in action
+	- A larger state can violate another's sovereignty, simply because they're more powerful
+- Much of irregular migration comes from global conflict zones
+	- Regions in the Middle East, Africa, Southeast Asia, and Central America have been prone to violence
+	- Syrian refugee crisis is a huge example of this
+		- States turned a domestic issue into a proxy war, utterly violating Syria's right to sovereignty
+		- Iran and Russia backing the gv
 
 
 4x6 index card
