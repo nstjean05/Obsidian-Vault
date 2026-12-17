@@ -15,18 +15,28 @@ A theme of this class has been that the global order is experiencing a time of t
 		- Regained trust with America, or more independence?
 		- The U.S. recently banned ALL Chinese EVs, will Canada roll back its limited acceptance?
 - Long term changes (15-20+ years)
-	- Questions of whether the world will become unipolar, bipolar, multipolar, concert of europe, Blocs
+	- Questions of whether the world will become unipolar, bipolar, multipolar, concert of Europe, Blocs
 	- Will the U.S. be able to retain hegemony, or will China equal it?
 		- Note that China's population is struggling
 	- Will additional blocs form? U.S., China, EU, Brazil, Indonesia, Russia
-
-
 
 
 A significant question of global politics is how to maintain a sense of order through effective global governance. Choose ***one*** of the following and explain, using examples from the readings and current events, how it assists in creating or shaping a sense of order in global governance and what its limitations are.
 1. International Law
 2. United Nations
 3. NGOs
+
+- NGOs are a massive part of a functioning global governance. While not *necessary* for global governance, they are absolutely needed for an *effective* global governance in the modern world.
+- They give states a way to operate internationally, but with a degree of separation
+	- One of the main sources of funding for NGOs is from states
+	- This gives states a way to influence international policy, and help incubate NGOs who sympathize
+	- However, this also gives them a degree of separation, allowing plausible deniability of the states' sway
+- NGOs are able to grow to massive scale, yet remain nimble compared to state operations
+	- NGOs are run by a small group of people, relative to a state
+	- They are able to adapt and change their policy and where they work according to current events, when a state 
+
+
+
 
 
 There are several influences that shape the way that we, as individuals, view the problems and solutions of global governance. Using the policy challenge of irregular migration, choose ***one*** from **each** of the following and describe how it influences how **you** approach this policy challenge. 
@@ -62,7 +72,10 @@ There are several influences that shape the way that we, as individuals, view th
 	- Regions in the Middle East, Africa, Southeast Asia, and Central America have been prone to violence
 	- Syrian refugee crisis is a huge example of this
 		- States turned a domestic issue into a proxy war, utterly violating Syria's right to sovereignty
-		- Iran and Russia backing the gv
+		- Iran and Russia backing the government
+		- Turkey, Gulf States, and US backing Kurds
+		- Splitting the country and displacing millions of people
+		- This further violates other states rights to sovereignty, as they are forced to accept immigrants
 
 
 4x6 index card
