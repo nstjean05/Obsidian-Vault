@@ -33,7 +33,20 @@ There are several influences that shape the way that we, as individuals, view th
 1. IR Theory (Pick one - Realism, liberalism, constructivism, marxism, other critical theories)
 2. International Ethics (Pick one - Cosmopolitanism (thick/thin) , communitarianism, Statism/Realism)
 
-
+- For IR theory, I will look at the challenge of irregular migration through a Marxist lens, since it has a great deal of explanatory power.
+- Money and economics underpin much of global international relations, given its fundamental power as a store of value - socially, economically, influentially, security.
+- Marxist theory would explain irregular migration as being an unavoidable byproduct of international class inequality.
+- There are wealthy regions of the world, and poor regions of the world, and there is massive incentive to reach the wealthy regions.
+- Many of the people crossing the Mexican border into the U.S. aren't mexican, but coming from unstable regions in South America, Africa and Asia
+	- Why would they travel so far, when there are safer immediate options?
+	- The wealth of the U.S. has a gravitational force, since it has so much power to change the lives of individuals who reach it 
+	- Even if they remain in the lowest economic classes in that region, they're still better off then back home
+- The only way to solve this problem is to implement international economic equity agreements.
+	- Immigrants to HICs don't actually want to leave their homelands, but they are highly incentivized to.
+	- HICs have only got their wealth because of preying on LICs
+		- Ex. Congo cobalt mining
+	- The problem of irregular migration can be solved by giving people a fair shot in their own country, with the excess wealth of the global 1%
+- This global equality will solve numerous knock-on issues (Ex. world hunger), raise the ability for LICs and MICs to industrialize, which will bring furt
 
 
 4x6 index card
