@@ -5,6 +5,10 @@ A theme of this class has been that the global order is experiencing a time of t
 	- Economic and military rise of China
 	- Birthrates lowering as countries increase development
 		- Debt cycles coming full circle and needing to be paid (Japan, France)
+		- This pushes states to take more drastic measures, as life gets more expensive
+		- France is in flames because it must somehow raise government revenue, either by raising taxes or pushing retirement
+		- Japan elected a right-leaning government as inflation accelerates
+		- These states have much less ability to project their power globally
 	- Faltering faith in U.S. ability to be the global police
 		- More wars in Ukraine, Iran, Israel
 - This means that the global governance is in a possible time of great transition
@@ -18,7 +22,7 @@ A theme of this class has been that the global order is experiencing a time of t
 	- Questions of whether the world will become unipolar, bipolar, multipolar, concert of Europe, Blocs
 	- Will the U.S. be able to retain hegemony, or will China equal it?
 		- Note that China's population is struggling
-	- Will additional blocs form? U.S., China, EU, Brazil, Indonesia, Russia
+	- Will additional blocs form? U.S., China, EU, Brazil, Indonesia, Russia, India
 - I think in the long run, we will reach a bipolar world
 	- U.S. and China
 	- Unlike before, this won't be because other states don't have a choice
@@ -51,6 +55,7 @@ A significant question of global politics is how to maintain a sense of order th
 		- NGOs might want to help people who a state is suppressing, but can't
 	- Since they aren't sovereign, they have little ability to actually make a state change their actions
 		- international organizations like the UN, who states agree to listen to, have trouble governing states. How much less influence must an NGO have?
+	- NGOs are also unelected, which can bring questions of the legitimacy of what they fight for
 
 
 
@@ -70,6 +75,9 @@ There are several influences that shape the way that we, as individuals, view th
 	- Immigrants to HICs don't actually want to leave their homelands, but they are highly incentivized to.
 	- HICs have only got their wealth because of preying on LICs
 		- Ex. Congo cobalt mining
+		- Cheap labour to exploit the global working class
+		- As countries develop, this working class moves to a poorer region, as insentivized by capitalism
+			- Manufacturing in the U.S. --> China --> Thailand --> Ethopia/Nigeria
 	- The problem of irregular migration can be solved by giving people a fair shot in their own country, with the excess wealth of the global 1%
 - This global equality will solve numerous knock-on issues (Ex. world hunger), raise the ability for LICs and MICs to industrialize, which will bring further societal equality
 
@@ -83,12 +91,13 @@ There are several influences that shape the way that we, as individuals, view th
 - Large states like Australia can dominate the conversation
 	- The safe-third-state program shows this in action
 	- A larger state can violate another's sovereignty, simply because they're more powerful
+	- Ex. Australia pushing immigrants to indonesia
 - Much of irregular migration comes from global conflict zones
 	- Regions in the Middle East, Africa, Southeast Asia, and Central America have been prone to violence
 	- Syrian refugee crisis is a huge example of this
 		- States turned a domestic issue into a proxy war, utterly violating Syria's right to sovereignty
 		- Iran and Russia backing the government
-		- Turkey, Gulf States, and US backing Kurds
+		- Turkey, Gulf States, backing opposition, US backing Kurds
 		- Splitting the country and displacing millions of people
 		- This further violates other states rights to sovereignty, as they are forced to accept immigrants
 
