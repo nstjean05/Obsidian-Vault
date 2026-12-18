@@ -1,5 +1,3 @@
-
-
 A theme of this class has been that the global order is experiencing a time of transition. What is changing and why? What does this mean for the future of global governance in the short term? What about the long term?
 - There are many reasons for a changing world order.
 	- Economic and military rise of China
